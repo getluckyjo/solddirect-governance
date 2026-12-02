@@ -84,6 +84,10 @@ def cmd_secretary(args) -> int:
         on = date.fromisoformat(args.on) if args.on else date.today()
         print(secretary.mark_done(args.id, on, args.evidence or ""))
         return 0
+    if args.action == "sheet":
+        import json
+        print(json.dumps(secretary.sheet_rows()))
+        return 0
     path = secretary.write(horizon=args.days)
     print(path.read_text())
     return 0
@@ -101,7 +105,8 @@ def main(argv=None) -> int:
     inv.add_argument("--preview", action="store_true", help="render a DRAFT pdf without recording it")
     inv.add_argument("--reissue", metavar="INV-NNNN", help="re-render an issued invoice under its own number")
     sec = sub.add_parser("secretary")
-    sec.add_argument("action", nargs="?", choices=["done"], help="mark an obligation done")
+    sec.add_argument("action", nargs="?", choices=["done", "sheet"],
+                     help="done: mark an obligation done; sheet: print the Drive sheet rows as JSON")
     sec.add_argument("id", nargs="?")
     sec.add_argument("--on", help="date it was done (default today)")
     sec.add_argument("--evidence", help="link to the filing or signed document")

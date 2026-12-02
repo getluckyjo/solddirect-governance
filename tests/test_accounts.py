@@ -211,3 +211,11 @@ def test_digest_lists_overdue_items_first():
     text = secretary.digest(today=date(2026, 12, 10))
     assert text.index("## Overdue") < text.index("## Due in the next")
     assert "Sign" in text.split("## Due in the next")[0]          # the 4 December signing is late on the 10th
+
+
+def test_sheet_rows_list_every_obligation_once():
+    rows = secretary.sheet_rows()
+    titles = [r[2] for r in rows[1:] if len(r) > 2 and r[2]]
+    assert sorted(titles) == sorted(i.title for i in secretary.load())
+    dated = [r for r in rows[1:] if r[0] and r[0][0].isdigit()]
+    assert all(r[1].startswith('=IF(I') for r in dated)

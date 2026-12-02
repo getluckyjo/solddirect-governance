@@ -44,6 +44,13 @@ let an overdue item go unmentioned, whatever else the conversation is about.
   Paysoft's written approval is needed first.
 - **Paysoft reporting** (MOU clause 8): monthly management accounts within 20 business days of
   month-end; the annual budget before the year starts; the AFS when approved.
+- **Drive**: the company records folder is
+  https://drive.google.com/drive/folders/1YksBtOSPzIB7eUTBloKC-aFtfhFd-1LO (in Dean's shared
+  "SoldDirect." folder; numbered 01 Incorporation and MOI to 10 Contracts and partners). File each
+  signed document there and put its link in the register or as the calendar item's evidence.
+- **The sheet**: "Sold Direct - Compliance calendar" in that folder mirrors the calendar. After any
+  calendar change, regenerate it: `python3 -m sdbooks secretary sheet` prints the rows; write them
+  to `Calendar!A1` with USER_ENTERED (Sold Direct Google account), clearing old rows first.
 - **Every month** (first business day): run the digest and draft one email to Dean and
   Johannes from `reports/governance.md` (format per the SoldDirect CLAUDE.md email rules).
   Draft only; Johannes sends.

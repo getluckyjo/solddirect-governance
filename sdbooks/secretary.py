@@ -246,6 +246,35 @@ def write(today: date | None = None, horizon: int = 60) -> Path:
     return OUT
 
 
+DRIVE = {
+    "records": "https://drive.google.com/drive/folders/1YksBtOSPzIB7eUTBloKC-aFtfhFd-1LO",
+    "sheet_id": "1kFRgHE7ICC0k8KKcVfJjrI54yQ5ZrKlwNTCX_d3fnIk",   # "Sold Direct - Compliance calendar", tab "Calendar"
+}
+
+
+def sheet_rows() -> list[list]:
+    """The rows of the compliance calendar sheet in Drive (header first): dated items by due date,
+    then the ones waiting on a trigger. Write them with USER_ENTERED into Calendar!A1 (the sheet's
+    locale is en_GB, so DD/MM/YYYY dates parse as dates)."""
+    every = {"year": "Every year", "quarter": "Every quarter", "month": "Every month", "fixed_dates": "Twice a year"}
+    state = {"open": "Open", "done": "Done", "not_yet_applicable": "Waiting on trigger"}
+    items = load()
+    rows = [["Due", "Days left", "Obligation", "Area", "Owner", "What to do", "Law", "Recurs", "Status",
+             "Evidence (Drive link)", "Source"]]
+    for i in sorted([i for i in items if i.due], key=lambda i: (i.due, i.id)):
+        d, n = i.due, len(rows) + 1
+        rows.append([f"{d:%d/%m/%Y}", f'=IF(I{n}="Done","",DATE({d.year},{d.month},{d.day})-TODAY())', i.title, i.area,
+                     i.owner, i.action, i.law, every.get((i.recur or {}).get("every"), "Once"), state[i.status],
+                     i.evidence, i.source])
+    for i in [i for i in items if not i.due]:
+        rows.append(["On trigger", "", i.title, i.area, i.owner, f"{i.trigger} {i.action}".strip(), i.law,
+                     every.get((i.recur or {}).get("every"), "Once"), state[i.status], i.evidence, i.source])
+    rows.append([""] * 11)
+    rows.append(["Kept in sync with secretary/calendar.yaml in getluckyjo/solddirect-governance. Update the calendar "
+                 "there (or ask Claude to mark an item done); this sheet is regenerated from it."] + [""] * 10)
+    return rows
+
+
 def mark_done(item_id: str, on: date, evidence: str = "") -> str:
     """Record that an obligation was met and roll a recurring one to its next due date.
     Edits secretary/calendar.yaml in place (keeps the file's order)."""
