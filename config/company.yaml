@@ -1,0 +1,62 @@
+# Sold Direct (Pty) Ltd - books and company secretary configuration
+company: Sold Direct (Pty) Ltd
+registration: 2026/615735/07
+currency: ZAR
+financial_year_end_month: 2        # year ends 28/29 February; the first year ends 28 February 2027
+books_open: 2026-08-02             # the day before incorporation (3 August 2026); everything is posted from 3 August
+report_to: 2026-10-31              # until the first bank statements arrive: the last month the journals cover
+
+# Bank accounts. `suffix` is matched against the account number printed on each statement, so
+# statements route themselves to the right folder and ledger account. The first account is the
+# main one: the reporting period ends at the last complete month its statements cover.
+# Capitec: the business account is being opened (Dean, December 2026) - replace the suffix with the
+# last four digits of the account number when it is open. Paysoft: Sold Direct's client account
+# on Paysoft's system (MOU clause 12) - its statement reader is added once the first export exists.
+bank_accounts:
+  - suffix: "0000"
+    folder: capitec-business
+    ledger: "090"
+    name: Capitec Business Account
+  - suffix: "PAYSOFT"
+    folder: paysoft-client
+    ledger: "092"
+    name: Paysoft client account
+
+# What goes on every invoice (seller fees on the 1% plan, referral invoices to partners).
+invoicing:
+  prefix: SD-
+  digits: 4
+  next_after: SD-0000
+  default_due_days: 7
+  address: 5th Floor, Mercantile Building, 63 Hout Street, Cape Town, 8001
+  email: accounts@solddirect.co.za
+  bank: "[Capitec business account details once open]"
+
+# Context for the bookkeeper (Claude) when a bank line matches no rule.
+bookkeeper_context: >-
+  Sold Direct is a South African estate agency for private sellers in Cape Town, run on WhatsApp, launching
+  on 1 April 2027. It earns referral commission from its bond originator partner (MortgageMarket) and a 1%
+  fee from sellers on its Flex plan. Before launch its costs are software and hosting (Claude, Vercel,
+  Railway, Supabase, Twilio, Resend, Firecrawl, Google Workspace), platform development (Lava Lamp Lab),
+  registrations (PPRA, CIPC, trade mark), brand design, practice oversight by a principal property
+  practitioner, and launch marketing. It is not VAT registered. Its founders are Dean Kruger (director) and
+  Johannes le Roux; costs they paid personally are owed to them in their loan accounts. Paysoft (Pty) Ltd
+  invests R1.5 million for 15% (December 2026), paid in tranches into Sold Direct's Paysoft client account.
+
+# Wording on the management accounts.
+report:
+  source: >-
+    The books opened on incorporation (3 August 2026); costs the founders paid before the bank account
+    opened are posted from the receipts in journals/ and owed to them in their loan accounts. Unaudited.
+  pnl_lede: By month, with the year to date. Costs are positive; losses are in brackets.
+  loans_note: >-
+    The founders are not paid. Costs they paid personally for the company are credited to their loan
+    accounts and debited when the company repays them.
+  basis:
+    - "The books open on incorporation (3 August 2026) at nil. Costs paid before then (June and July 2026) are start-up costs of the company, owed to the founder who paid them."
+    - "Every line on every bank statement is posted. Each statement is proved against its own running balance before it is used, and overlapping statements are de-duplicated."
+    - "Coding follows the rules in <code>config/rules.yaml</code>. Anything new goes to Suspense or is classified by Claude and flagged for review."
+    - "Paysoft's investment is share capital, recorded as each tranche is paid and each quarter's support is delivered, when the matching shares are issued (MOU clause 4; shares issued as paid)."
+    - "Platform development (Lava Lamp Lab) is expensed as incurred, the treatment the IFRS for SMEs requires for development costs (section 18). To confirm with the accountant."
+    - "Costs belong to the month they were incurred: supplier bills not yet paid are trade payables (<code>config/bills.yaml</code>)."
+    - "The company is not VAT registered, so all amounts include VAT. No income tax is provided while the company makes losses."

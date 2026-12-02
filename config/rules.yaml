@@ -1,0 +1,42 @@
+# Bank line -> ledger account rules.  Checked top to bottom; the first match wins.
+#
+#   match:    regular expression on the bank's description (case-insensitive)
+#   category: regular expression on the bank's own category (new Capitec layout only)
+#   dir:      in | out  (money in or money out); omit for both
+#   account:  ledger code from config/accounts.yaml
+#   check:    true = posts, but appears in the review list until someone confirms it
+#   note:     why the rule exists (shown in the review list)
+#
+# Specific rules first, generic ones last.  Anything that matches nothing goes to Suspense (850)
+# and into the review list - add a rule and rebuild. Bank fees in Capitec's Fee column post to 404.
+# The rules below are the suppliers and partners known at December 2026; refine them on the first
+# real statements.
+
+rules:
+  # ---------------------------------------------------------------- own accounts
+  - {match: 'paysoft.*(transfer|sweep)|transfer.*paysoft', account: "092", transfer: paysoft-client, note: "Transfer between the Paysoft client account and Capitec"}
+  # ---------------------------------------------------------------- funding
+  - {match: 'paysoft', dir: in, account: "970", check: true, note: "Paysoft investment tranche: share capital once the matching shares are issued (MOU clause 4)"}
+  - {match: 'le ?roux', dir: in, account: "651", note: "Johannes le Roux paying money in (his loan account)"}
+  - {match: 'kruger', dir: in, account: "652", note: "Dean Kruger paying money in (his loan account)"}
+  - {match: 'le ?roux', dir: out, account: "651", note: "Repaying Johannes le Roux (his loan account)"}
+  - {match: 'kruger', dir: out, account: "652", note: "Repaying Dean Kruger (his loan account)"}
+  # ---------------------------------------------------------------- revenue
+  - {match: 'mortgage ?market', dir: in, account: "210", note: "Bond origination commission (MortgageMarket referral agreement)"}
+  - {match: 'lmw|lionel murray', dir: in, account: "220", check: true, note: "LMW co-marketing - confirm what it is for"}
+  # ---------------------------------------------------------------- platform and data
+  - {match: 'lava ?lamp', dir: out, account: "415", note: "Platform development (Lava Lamp Lab)"}
+  - {match: 'property ?24|propctrl', dir: out, account: "300", note: "Property24 listings subscription"}
+  - {match: '\bloom\b|lightstone', dir: out, account: "310", note: "Valuations and property data"}
+  - {match: 'halo ?desk|360dialog|clickatell|twilio', dir: out, account: "320", note: "WhatsApp messaging"}
+  # ---------------------------------------------------------------- software and hosting
+  - {match: 'anthropic|claude\.ai|vercel|railway|supabase|resend|firecrawl|google.*(workspace|gsuite)|github|godaddy|domain', dir: out, account: "485", note: "Software, hosting and domains"}
+  # ---------------------------------------------------------------- registrations and practice
+  - {match: '\bppra\b|property practitioners|fidelity fund', dir: out, account: "411", note: "PPRA registration and Fidelity Fund certificate"}
+  - {match: '\bcipc\b|companies and intellectual', dir: out, account: "411", note: "CIPC filings and trade mark"}
+  - {match: 'gert', dir: out, account: "410", note: "Practice oversight (principal property practitioner)"}
+  # ---------------------------------------------------------------- marketing and design
+  - {match: 'meta|facebook|instagram|google ?\*? ?ads|linkedin', dir: out, account: "400", note: "Online advertising"}
+  # ---------------------------------------------------------------- bank
+  - {match: 'monthly (account )?fee|service fee|admin fee|sms notification', dir: out, account: "404", note: "Bank charges"}
+  - {match: 'interest', dir: in, account: "270", note: "Interest received"}

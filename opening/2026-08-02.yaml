@@ -1,0 +1,6 @@
+# Opening position: the company was incorporated on 3 August 2026 with nothing in it.
+# The founders' shares were issued for no payment (amount paid nil on certificates 001 and 002).
+date: 2026-08-02
+source: Incorporation on 3 August 2026 (CoR14.3); no assets or liabilities
+balances: {}
+balancing_account: "960"

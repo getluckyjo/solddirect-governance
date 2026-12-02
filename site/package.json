@@ -1,0 +1,8 @@
+{
+  "name": "solddirect-accounts",
+  "private": true,
+  "description": "Sold Direct management accounts and governance status. Static pages written by `python3 -m sdbooks build`; the only dependency is the helper the password gate in middleware.js uses to pass a request through.",
+  "dependencies": {
+    "@vercel/functions": "^3.9.3"
+  }
+}

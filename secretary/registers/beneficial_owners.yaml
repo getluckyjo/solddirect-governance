@@ -1,0 +1,8 @@
+# Beneficial ownership (Companies Act s56(5A)-(7) and Regulation 32A; CIPC filing). Each natural person
+# who holds 5% or more of the shares directly or indirectly, or who controls the company.
+filed_with_cipc: 2026-08-20
+owners:
+  - {name: Dean Kruger, interest: "50% direct", control: "sole director"}
+  - {name: Johannes le Roux, interest: "50% direct"}
+update_due: ""               # set when Paysoft's shares are issued (its own beneficial owners hold 5% or more of Sold Direct indirectly)
+update_reason: ""

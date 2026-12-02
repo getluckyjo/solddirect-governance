@@ -1,0 +1,11 @@
+# Shareholders of Sold Direct (Pty) Ltd after the subdivision of 2 December 2026 (100 shares into
+# 100 000; special resolution of the same date; certificates 003 and 004). Authorised: 1 000 000
+# ordinary no par value shares (CoR15.2, CIPC reference 9472372276). Founders paid nothing for their
+# shares (amount paid nil on certificates 001 and 002).
+# Paysoft (Pty) Ltd: 17 647 shares at R85.00 (15%), issued as each tranche is paid and each quarter's
+# support is delivered (MOU 2 December 2026). Add it here as shares are actually issued, never before.
+# Never add ID numbers or addresses here.
+shares_issued: 100000
+shareholders:
+  - {name: Dean Kruger, shares: 50000, paid: 0, loan_account: "652", director: true, role: Director, loan_is: "Costs paid for the company"}
+  - {name: Johannes le Roux, shares: 50000, paid: 0, loan_account: "651", director: false, role: "", loan_is: "Costs paid for the company"}

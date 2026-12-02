@@ -1,0 +1,31 @@
+# Manual journals for the year ending 28 February 2027.
+# Each entry: date, memo, lines {account: amount} (debit +, credit -), must sum to zero.
+#   provisional: true                 -> listed as a warning on every report
+#   skip_if_statements_cover:         -> dropped automatically once real statements exist
+#     {folder: <statements folder>, through: <date>}
+notes:
+  - >-
+    Costs paid by Johannes le Roux for Sold Direct from June to October 2026 (R25 973.75), from the
+    receipts in the "Spent to date" sheet of context/funding/Sold-Direct-Funding-to-Launch.xlsx in the
+    SoldDirect repository: Claude at 36% of each bill (Sold Direct's share), Vercel, Railway, Resend,
+    Firecrawl, Twilio, Google Workspace and the two domains at 100%, and internet and phone at an
+    estimated R1 500 a month. R16 876.69 of it was billed to Get Lucky Golf Club's account, R599.86 to
+    Johannes's personal account, R997.20 to the Sold Direct Google account and R7 500 is the internet
+    estimate. All of it is credited to Johannes's loan account until reimbursed from the first Paysoft
+    tranche (term sheet, operating capital O1).
+entries:
+  - date: 2026-08-03
+    memo: >-
+      Start-up costs before incorporation, June and July 2026: software and hosting R6 514.46, domains
+      (solddirect.co.za, sellbuydirect.co.za) R204.70, internet and phone R3 000 (estimate), paid by
+      Johannes le Roux
+    lines: {"430": 9719.16, "651": -9719.16}
+  - date: 2026-08-31
+    memo: August 2026 software and hosting (R3 715.20) and internet and phone (R1 500, estimate), paid by Johannes le Roux
+    lines: {"485": 3715.20, "489": 1500.00, "651": -5215.20}
+  - date: 2026-09-30
+    memo: September 2026 software and hosting (R2 800.70) and internet and phone (R1 500, estimate), paid by Johannes le Roux
+    lines: {"485": 2800.70, "489": 1500.00, "651": -4300.70}
+  - date: 2026-10-31
+    memo: October 2026 software and hosting (R5 238.69) and internet and phone (R1 500, estimate), paid by Johannes le Roux
+    lines: {"485": 5238.69, "489": 1500.00, "651": -6738.69}

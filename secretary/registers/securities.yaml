@@ -1,0 +1,18 @@
+# Securities register (Companies Act 71 of 2008, s50) - the working copy. The signed register, share
+# certificates and ID details are in the company records folder in Google Drive; this file holds
+# no ID numbers or addresses. Update it in the same change as every share issue or transfer.
+class: Ordinary shares of no par value (single class, MOI article 2.1)
+authorised: 1000000          # CoR15.2 accepted by CIPC on 02/12/2026, reference 9472372276 (was 1 000)
+issued: 100000
+transfer_restriction: MOI article 2.1(2) (private company)
+certificates:
+  - {number: "001", holder: Dean Kruger, shares: 50, numbers: "1-50", issued: 2026-08-04, paid: 0, status: cancelled, cancelled: 2026-12-02, note: "Subdivided 1 000 for 1 into certificate 003"}
+  - {number: "002", holder: Johannes le Roux, shares: 50, numbers: "51-100", issued: 2026-08-04, paid: 0, status: cancelled, cancelled: 2026-12-02, note: "Subdivided 1 000 for 1 into certificate 004"}
+  - {number: "003", holder: Dean Kruger, shares: 50000, numbers: "1-50000", issued: 2026-12-02, paid: 0, status: active, note: "Signed by two persons authorised by the board (s51(1)(c)) - to sign"}
+  - {number: "004", holder: Johannes le Roux, shares: 50000, numbers: "50001-100000", issued: 2026-12-02, paid: 0, status: active, note: "Signed by two persons authorised by the board (s51(1)(c)) - to sign"}
+pending:
+  - holder: Paysoft (Pty) Ltd (2012/167897/07)
+    shares: 17647
+    price: 85.00
+    basis: MOU of 02/12/2026 and term sheet; issued as each tranche is paid and each quarter's support is delivered (shares issued as paid)
+    preemptive_rights: waived by both shareholders in the special resolutions of 02/12/2026, if the agreements are signed by 18/12/2026

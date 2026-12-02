@@ -1,0 +1,8 @@
+# Journals the system posts at every month end, without anyone keying them.
+# The founders are not paid, so there are no retainers. Add depreciation here when the company
+# buys equipment it capitalises.
+director_retainers: []
+depreciation: []
+amortisation: []
+reallocations: []
+deferred_income: []

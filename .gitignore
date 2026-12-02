@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+# statement passwords live here or in the STATEMENT_PASSWORDS secret - never in git
+config/secrets.local.yaml
+# invoice previews (python3 -m sdbooks invoice ... --preview)
+sales/drafts/DRAFT-*

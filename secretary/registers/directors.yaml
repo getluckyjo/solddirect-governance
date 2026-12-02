@@ -1,0 +1,10 @@
+# Register of directors (Companies Act s24(3)(b), s70). Changes are filed with CIPC on CoR39 within
+# 10 business days (s70(6)). Every director of a property practice must hold a Fidelity Fund
+# certificate (Property Practitioners Act s48(2)); the company earns no remuneration otherwise (s56).
+directors:
+  - {name: Dean Kruger, role: Director (sole), appointed: 2026-08-03, ffc: "in progress (PPRA)"}
+observers:
+  - {name: "Paysoft nominee (to be named)", basis: "MOU clause 8: board observer until a Fidelity Fund certificate is held; director of the holding company once formed", from: "on signing the definitive agreements"}
+prescribed_officers: []
+company_secretary: "None appointed (not required for a private company, s86). The founders and this repository carry the duties."
+auditor: "None. The annual financial statements are independently reviewed or compiled according to the public interest score (Companies Regulations 26-29)."

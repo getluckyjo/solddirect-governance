@@ -1,0 +1,17 @@
+# Notes on the figures - shown on the management accounts for the current year, for the directors
+# and shareholders. Figures in braces are filled in from the books at each build:
+# {period_end}, {cash}, {net_liabilities}, {R:651+652}, {Rm:651+652}.
+notes:
+  - title: Going concern
+    text: >-
+      At {period_end} the company had {cash} in the bank. It has not started trading: it launches on
+      1 April 2027. Its costs so far have been paid by its founders ({R:651+652} owed to them). Paysoft
+      (Pty) Ltd has agreed to invest R1.5 million for 15% (R800 000 in cash in tranches from December 2026
+      to March 2027 and R700 000 in support over 24 months), and the company is raising a R1 million seed
+      round. The accounts are prepared on a going-concern basis, which depends on that funding.
+  - title: Costs paid by the founders
+    text: >-
+      Software, hosting, domains and internet from June to October 2026 were paid by Johannes le Roux,
+      most of them on Get Lucky Golf Club's account, and are owed to him until the company reimburses
+      him from the first Paysoft tranche. To confirm with the accountant whether the part Get Lucky paid
+      is owed to Get Lucky rather than to Johannes.

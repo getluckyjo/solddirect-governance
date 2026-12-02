@@ -1,0 +1,6 @@
+# Register of resolutions (Companies Act s24(3)(d): copies of all resolutions kept for 7 years).
+# number: SR = shareholders, BR = board. status: drafted | signed | filed (filed = sent to CIPC where required).
+# evidence: link to the signed copy in the Drive company records folder.
+resolutions:
+  - {number: SR-2026-01, date: 2026-12-02, body: shareholders, title: "Increase in authorised shares to 1 000 000; subdivision 1 000 for 1; waiver of pre-emptive rights for the Paysoft issue", status: drafted, evidence: "", cipc: "CoR15.2 accepted 02/12/2026 (ref 9472372276)"}
+  - {number: BR-2026-01, date: 2026-12-02, body: board, title: "Share certificates 003 and 004; certificate signatories; Paysoft MOU and agreements; Capitec and Paysoft accounts", status: drafted, evidence: ""}

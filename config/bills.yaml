@@ -1,0 +1,31 @@
+# Supplier bills: a cost of the month they belong to (`for`, else the bill date) and owed
+# (800 Trade payables) until a payment clears them.  A payment out of the bank whose line
+# matches `match`, made on or after the bill date, pays the oldest open bills of that supplier
+# first.  Add a bill here when it arrives and is not paid in the month it belongs to.
+# The three below are from the funding-to-launch plan (October 2026); replace the numbers with the
+# supplier's own invoice numbers when the invoices are filed.
+bills:
+  - supplier: Esti (brand identity)
+    number: ESTI-1
+    date: 2026-09-26
+    due: 2026-09-26
+    amount: 12000.00
+    account: "401"
+    match: 'esti'
+    description: Sold Direct identity, phase 1, invoice 1
+  - supplier: PJ (logo and brand guidelines)
+    number: PJ-1
+    date: 2026-10-05
+    due: 2026-10-05
+    amount: 20000.00
+    account: "401"
+    match: '\bpj\b'
+    description: Logo design and brand guidelines
+  - supplier: PPRA (via Mbali)
+    number: PPRA-1
+    date: 2026-10-28
+    due: 2026-10-28
+    amount: 14793.00
+    account: "411"
+    match: 'ppra|mbali'
+    description: Agency registration R3 625, trust-account exemption R2 635, linking the principal and issuing certificates R1 760, PPRA fees R6 773

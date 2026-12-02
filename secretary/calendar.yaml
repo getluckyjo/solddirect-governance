@@ -1,0 +1,245 @@
+# The compliance calendar: every obligation Sold Direct (Pty) Ltd must meet, the law or agreement it
+# comes from, who owns it, the next due date and how it recurs. The secretary (python3 -m sdbooks
+# secretary) reads this file; mark an item done with `python3 -m sdbooks secretary done <id>`.
+#
+# Fields: id, title, area, law (the source), owner, due (next due date, YYYY-MM-DD) or trigger (for
+# obligations that start on an event), action (what to do), recur ({every: year|quarter|month|months|
+# fixed_dates, ...}, roll: back moves a weekend or holiday deadline to the business day before),
+# status (open | done | not_yet_applicable), evidence (Drive link), source (where the rule is published),
+# notes, history.
+# Owners: Dean (sole director), Johannes, Accountant (to appoint), Secretary (this repository, via Claude).
+# Company: Sold Direct (Pty) Ltd 2026/615735/07, incorporated 3 August 2026, year-end end of February.
+obligations:
+  # ------------------------------------------------------------ Paysoft investment (December 2026)
+  - id: sign-resolutions
+    title: Sign the share capital resolutions
+    area: Companies Act
+    law: "Companies Act s16(1)(c), s36, s39, s60, s65(9); MOI art. 2.1(3)"
+    owner: Dean and Johannes
+    due: 2026-12-04
+    action: Dean and Johannes sign SR-2026-01; Dean signs BR-2026-01. File both in Drive and link them in the resolutions register.
+  - id: sign-certificates
+    title: Sign share certificates 003 and 004
+    area: Companies Act
+    law: "Companies Act s51(1)(c)"
+    owner: Dean and Johannes
+    due: 2026-12-04
+    action: Both sign each certificate (two persons authorised by the board). File the signed copies and the updated securities register in Drive.
+  - id: paysoft-agreements
+    title: Sign the Paysoft subscription and shareholders' agreements
+    area: Agreements
+    law: "MOU 02/12/2026 clauses 14-16; term sheet"
+    owner: Dean
+    due: 2026-12-11
+    action: Sign the definitive agreements and the amended MOI; receive tranche 1 (R272 406). The MOU lapses on 18/12/2026 if not signed.
+  - id: issue-paysoft-shares
+    title: Issue Paysoft's shares as each payment arrives
+    area: Companies Act
+    law: "Companies Act s38, s40, s50, s51; MOU clause 4"
+    owner: Dean
+    trigger: Each Paysoft tranche paid or each quarter's support delivered
+    action: Board resolution issuing the shares for that payment (R85.00 each), certificate, securities register and cap table updated the same day.
+    status: not_yet_applicable
+  - id: paysoft-approvals
+    title: Get Paysoft's written approval before any reserved matter
+    area: Agreements
+    law: "MOU clause 7 (reserved matters)"
+    owner: Dean and Johannes
+    trigger: "Before: issuing shares or options, changing share classes, amending the MOI or shareholders' agreement, new investors or their terms, a change of strategy, borrowing or spending outside the budget, selling assets or IP, a merger or sale, related-party deals, dividends, a listing, winding up or business rescue."
+    action: Ask Paysoft in writing and keep the approval with the board papers.
+    status: not_yet_applicable
+  - id: paysoft-management-accounts
+    title: Monthly management accounts to Paysoft
+    area: Agreements
+    law: "MOU clause 8 (within 20 business days of month-end)"
+    owner: Johannes
+    due: 2027-01-29
+    recur: {every: month, business_days_after_month_end: 20}
+    action: Close the month in these books (python3 -m sdbooks build) and send the management accounts link to Paysoft.
+    status: not_yet_applicable
+    notes: Starts with the December 2026 month-end once the agreements are signed.
+  - id: annual-budget
+    title: Annual budget to Paysoft
+    area: Agreements
+    law: "MOU clause 8"
+    owner: Johannes
+    due: 2027-02-26
+    recur: {every: year}
+    action: Budget and cash-flow forecast for the year starting 1 March, approved by the board and sent to Paysoft before the year starts.
+
+  # ------------------------------------------------------------ CIPC and the Companies Act
+  - id: cipc-annual-return
+    title: CIPC annual return and beneficial ownership confirmation
+    area: Companies Act
+    law: "Companies Act s33(1); Companies Regulation 30 (within 30 business days after the anniversary of incorporation); s56 and Regulation 32A (beneficial ownership)"
+    owner: Dean (Secretary prepares)
+    due: 2027-09-15
+    recur: {every: year, anchor: 2026-08-03, business_days_after: 30}
+    action: Confirm the beneficial ownership filing is current, then file the annual return on the CIPC portal with the financial accountability supplement (or the AFS if the score requires it) and pay the fee. File the CIPC confirmation in Drive.
+    source: https://www.cipc.co.za
+    notes: Late filing adds penalties; two years unfiled lets CIPC deregister the company.
+  - id: beneficial-ownership-update
+    title: Update beneficial ownership at CIPC after any change
+    area: Companies Act
+    law: "Companies Act s56(5A)-(7); Companies Regulation 32A (within 10 business days of the change)"
+    owner: Dean (Secretary prepares)
+    trigger: "Any issue or transfer of shares that changes who holds 5% or more directly or indirectly, or who controls the company. The first Paysoft share issue (15%) triggers it: list Paysoft's own beneficial owners."
+    action: Update secretary/registers/beneficial_owners.yaml (set update_due), file the change on the CIPC beneficial ownership portal, and file the confirmation in Drive.
+    status: not_yet_applicable
+  - id: director-changes
+    title: File director changes with CIPC
+    area: Companies Act
+    law: "Companies Act s70(6) (CoR39 within 10 business days)"
+    owner: Dean (Secretary prepares)
+    trigger: Any director appointed, resigning or removed (for example a Paysoft nominee once they hold a Fidelity Fund certificate).
+    action: Board or shareholder resolution, consent to act from the new director, CoR39 on the CIPC portal, update secretary/registers/directors.yaml.
+    status: not_yet_applicable
+  - id: public-interest-score
+    title: Calculate the public interest score and appoint the reviewer
+    area: Companies Act
+    law: "Companies Regulations 26(2), 28 and 29; Companies Act s30(2), s30(2A)"
+    owner: Accountant
+    due: 2027-03-31
+    recur: {every: year}
+    action: Work out the score for the year ended 28 February and record it. It decides whether the AFS are audited or independently reviewed. Appoint the independent reviewer (an accounting officer when the score is under 100).
+    notes: "The owner-managed exemption in s30(2A) does not apply: Johannes is a shareholder but not a director, so the AFS need at least an independent review."
+  - id: afs
+    title: Annual financial statements
+    area: Companies Act
+    law: "Companies Act s30(1) (within six months of year-end); MOU clause 8"
+    owner: Accountant
+    due: 2027-08-31
+    recur: {every: year}
+    action: AFS for the year ended 28 February, compiled and independently reviewed (or audited, per the public interest score), approved by the board, sent to the shareholders and Paysoft, and filed in Drive.
+  - id: board-meetings
+    title: Quarterly board meeting with minutes
+    area: Governance
+    law: "Companies Act s73 and s24(3)(d) (minutes kept for seven years); MOU clause 8 (Paysoft board observer)"
+    owner: Dean
+    due: 2027-03-31
+    recur: {every: quarter}
+    action: Board meeting with the Paysoft observer invited. Agenda from reports/governance.md and the latest management accounts. Minutes signed, filed in Drive and logged in secretary/registers/meetings.yaml.
+    notes: Not required by the Act for a private company, but the Paysoft observer right and the reserved matters make a fixed rhythm the safest way to keep records.
+  - id: directors-interests
+    title: Directors' declarations of personal financial interests
+    area: Companies Act
+    law: "Companies Act s75"
+    owner: Dean
+    due: 2027-03-31
+    recur: {every: year}
+    action: Dean declares any personal financial interest in contracts with the company (for example related-party arrangements) at the first board meeting of the year and whenever a new one arises; minute it.
+  # ------------------------------------------------------------ SARS
+  - id: sars-registration
+    title: Confirm the SARS income tax number and the public officer
+    area: Tax
+    law: "Tax Administration Act s22 and s246 (public officer); Income Tax Act s67"
+    owner: Dean
+    due: 2026-12-18
+    action: Confirm the company's income tax reference (issued with the CIPC registration), register the company on eFiling, and register Dean as public officer and registered representative. Record the reference in Drive only.
+  - id: provisional-tax
+    title: Provisional tax return (IRP6)
+    area: Tax
+    law: "Income Tax Act, Fourth Schedule (provisional tax): first period within six months of the start of the year, second by year-end"
+    owner: Accountant
+    due: 2027-01-29
+    recur: {every: fixed_dates, dates: [{month: 8, day: 31}, {month: 2, day: 28}], roll: back}
+    action: File the IRP6 on eFiling with an estimate of taxable income. While the company makes losses it is a nil return, but it must still be filed.
+    notes: "First year runs from 3 August 2026 to 28 February 2027, so the first period ends on 2 February 2027; filed by 29 January to be safe. Second due 26 February 2027 (28 February is a Sunday). Confirm both with the accountant."
+  - id: itr14
+    title: Company income tax return (ITR14)
+    area: Tax
+    law: "Tax Administration Act s25; SARS annual notice (within 12 months of year-end)"
+    owner: Accountant
+    due: 2028-02-29
+    recur: {every: year, roll: back}
+    action: File the ITR14 for the year ended 28 February 2027 with the AFS. Keep the assessed loss on record; it carries forward.
+  - id: vat-watch
+    title: VAT registration when turnover crosses the threshold
+    area: Tax
+    law: "VAT Act s23(1) (compulsory registration) and s23(3) (voluntary)"
+    owner: Johannes
+    trigger: Taxable supplies in any 12 months exceed the compulsory threshold in s23 (check the current amount on the SARS site), or are expected to in the next 12 months.
+    action: Watch the revenue line in the management accounts each month; register within 21 business days of crossing it. Decide with the accountant whether voluntary registration earlier is worth it.
+    status: not_yet_applicable
+  - id: employer-registration
+    title: Register as an employer (PAYE, UIF, SDL, COIDA)
+    area: Tax and labour
+    law: "Income Tax Act Fourth Schedule para 15 (within 21 business days); Unemployment Insurance Contributions Act; Skills Development Levies Act; COIDA s80"
+    owner: Dean
+    trigger: The first employee is hired or the first remuneration is paid.
+    action: Register for PAYE, UIF and SDL on eFiling (EMP101e) and with the Compensation Fund. Then EMP201 by the 7th of every month, EMP501 twice a year and the COIDA return of earnings each year.
+    status: not_yet_applicable
+  # ------------------------------------------------------------ PPRA (estate agency)
+  - id: ffc-company-and-dean
+    title: Fidelity Fund certificates for the company and Dean
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s47 and s48(2) (every director of a property practice must hold an FFC); s56 (no remuneration without one)"
+    owner: Dean
+    due: 2027-03-01
+    action: Follow the PPRA applications paid on 28/10/2026 (R14 793) through to issued certificates for the company and for Dean, file them in Drive and record them in the directors register. No mandate is signed and no commission earned before they are issued.
+    notes: Launch is 1 April 2027.
+  - id: ffc-renewal
+    title: Renew the Fidelity Fund certificates for the next year
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s47-48 and the PPRA renewal notice"
+    owner: Dean
+    due: 2027-10-29
+    recur: {every: year, roll: back}
+    action: Renewal applications for the company and every practitioner, with the current B-BBEE affidavit, tax compliance status and (if a trust account is held) the audited trust account report.
+    notes: Confirm the PPRA's renewal window for 2028 certificates when it is published.
+  - id: trust-account-decision
+    title: Decide whether Sold Direct holds trust money
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s54 (trust accounts) and s55 (audit)"
+    owner: Dean
+    due: 2027-02-26
+    action: Decide with Gert whether deposits always go straight to the conveyancer (no trust account) or Sold Direct opens a trust account. If it does, open it with the PPRA's approved bank and add the annual trust account audit to this calendar.
+  - id: bbbee-affidavit
+    title: B-BBEE sworn affidavit (EME)
+    area: B-BBEE
+    law: "B-BBEE Codes of Good Practice (exempted micro-enterprise, turnover under R10 million); required for the FFC"
+    owner: Dean
+    due: 2026-12-18
+    recur: {every: year}
+    action: Confirm the affidavit filed with the FFC application is on file in Drive and note its date. Renew it each year (it is valid for 12 months) before it lapses.
+  # ------------------------------------------------------------ FICA (estate agents are accountable institutions)
+  - id: fic-registration
+    title: Register with the Financial Intelligence Centre (goAML)
+    area: FICA
+    law: "Financial Intelligence Centre Act s43B; Schedule 1 (property practitioners are accountable institutions)"
+    owner: Dean
+    due: 2027-03-01
+    action: Register Sold Direct and its compliance officer on goAML before the first mandate. File the registration confirmation in Drive.
+  - id: fica-rmcp
+    title: Risk management and compliance programme, compliance officer and training
+    area: FICA
+    law: "FIC Act s42 (RMCP), s42A (compliance officer), s43 (training), s21-s24 (customer due diligence and records), s28-s29 (cash and suspicious transaction reports), s26B (targeted financial sanctions)"
+    owner: Dean
+    due: 2027-03-01
+    recur: {every: year}
+    action: Board-approved RMCP covering how sellers and buyers are identified and verified in the WhatsApp flows, sanctions screening, record keeping for five years and reporting. Appoint the compliance officer. Train everyone who handles clients before launch and each year after.
+  # ------------------------------------------------------------ POPIA and PAIA
+  - id: information-officer
+    title: Register the Information Officer with the Information Regulator
+    area: POPIA
+    law: "POPIA s55-s56; POPIA Regulations reg 4"
+    owner: Dean
+    due: 2026-12-18
+    action: Register Dean as Information Officer (and Johannes as deputy) on the Information Regulator's portal; file the confirmation in Drive.
+    notes: The website and the waitlist already collect personal information.
+  - id: paia-manual
+    title: Publish the PAIA manual
+    area: PAIA
+    law: "Promotion of Access to Information Act s51"
+    owner: Johannes
+    due: 2027-01-29
+    recur: {every: year}
+    action: Publish the PAIA manual on solddirect.co.za (categories of records, how to request them, the POPIA processing purposes) and review it each year.
+  - id: popia-breach
+    title: Report a personal information breach
+    area: POPIA
+    law: "POPIA s22 (as soon as reasonably possible)"
+    owner: Dean
+    trigger: Any reasonable belief that personal information was accessed or acquired without authority.
+    action: Notify the Information Regulator (form SCN1) and the affected people as soon as reasonably possible, and log it.
+    status: not_yet_applicable

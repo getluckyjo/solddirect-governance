@@ -1,0 +1,18 @@
+date,account,account_name,debit,credit,memo,ref,source
+2026-08-03,430,Start-up costs (before incorporation),9719.16,,"Start-up costs before incorporation, June and July 2026: software and hosting R6 514.46, domains (solddirect.co.za, sellbuydirect.co.za) R204.70, internet and phone R3 000 (estimate), paid by Johannes le Roux",fy2027#1,journal
+2026-08-03,651,Loan - Johannes le Roux,,9719.16,"Start-up costs before incorporation, June and July 2026: software and hosting R6 514.46, domains (solddirect.co.za, sellbuydirect.co.za) R204.70, internet and phone R3 000 (estimate), paid by Johannes le Roux",fy2027#1,journal
+2026-08-31,485,Software,3715.20,,"August 2026 software and hosting (R3 715.20) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#2,journal
+2026-08-31,489,Telephone,1500.00,,"August 2026 software and hosting (R3 715.20) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#2,journal
+2026-08-31,651,Loan - Johannes le Roux,,5215.20,"August 2026 software and hosting (R3 715.20) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#2,journal
+2026-09-26,401,Brand and design,12000.00,,"Esti (brand identity) ESTI-1: Sold Direct identity, phase 1, invoice 1",bill:ESTI-1,bill
+2026-09-26,800,Trade payables,,12000.00,"Esti (brand identity) ESTI-1: Sold Direct identity, phase 1, invoice 1",bill:ESTI-1,bill
+2026-09-30,485,Software,2800.70,,"September 2026 software and hosting (R2 800.70) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#3,journal
+2026-09-30,489,Telephone,1500.00,,"September 2026 software and hosting (R2 800.70) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#3,journal
+2026-09-30,651,Loan - Johannes le Roux,,4300.70,"September 2026 software and hosting (R2 800.70) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#3,journal
+2026-10-05,401,Brand and design,20000.00,,PJ (logo and brand guidelines) PJ-1: Logo design and brand guidelines,bill:PJ-1,bill
+2026-10-05,800,Trade payables,,20000.00,PJ (logo and brand guidelines) PJ-1: Logo design and brand guidelines,bill:PJ-1,bill
+2026-10-28,411,Registrations and licences (PPRA,14793.00,,"PPRA (via Mbali) PPRA-1: Agency registration R3 625, trust-account exemption R2 635, linking the principal and issuing certificates R1 760, PPRA fees R6 773",bill:PPRA-1,bill
+2026-10-28,800,Trade payables,,14793.00,"PPRA (via Mbali) PPRA-1: Agency registration R3 625, trust-account exemption R2 635, linking the principal and issuing certificates R1 760, PPRA fees R6 773",bill:PPRA-1,bill
+2026-10-31,485,Software,5238.69,,"October 2026 software and hosting (R5 238.69) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#4,journal
+2026-10-31,489,Telephone,1500.00,,"October 2026 software and hosting (R5 238.69) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#4,journal
+2026-10-31,651,Loan - Johannes le Roux,,6738.69,"October 2026 software and hosting (R5 238.69) and internet and phone (R1 500, estimate), paid by Johannes le Roux",fy2027#4,journal

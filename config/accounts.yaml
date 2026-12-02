@@ -1,0 +1,106 @@
+# Chart of accounts for Sold Direct (Pty) Ltd. Codes follow the Xero-style numbering the books engine
+# uses (090 bank, 404 bank charges, 455 bad debts, 610 receivables, 800 payables, 850 suspense,
+# 999 clearing are referenced by the code - keep them).
+# type: asset | liability | equity | income | cost_of_sales | expense | other_income | other_expense | tax
+# line: the line the account rolls into on the management accounts (layout below)
+accounts:
+  # --- assets
+  "090": {name: Capitec Business Account, type: asset, line: cash_business}
+  "092": {name: Paysoft client account, type: asset, line: cash_paysoft}
+  "610": {name: Trade receivables, type: asset, line: receivables}
+  "620": {name: Deposits and prepayments, type: asset, line: receivables}
+  # --- liabilities
+  "651": {name: Loan - Johannes le Roux, type: liability, line: shareholder_loans, loan_holder: Johannes le Roux}
+  "652": {name: Loan - Dean Kruger, type: liability, line: shareholder_loans, loan_holder: Dean Kruger}
+  "800": {name: Trade payables, type: liability, line: payables}
+  "850": {name: Suspense - awaiting classification, type: liability, line: suspense}
+  "999": {name: Clearing (should net to zero), type: liability, line: suspense}
+  # --- equity
+  "960": {name: Accumulated loss brought forward, type: equity, line: retained}
+  "970": {name: Share capital, type: equity, line: share_capital}
+  # --- income
+  "200": {name: Seller fees (Flex plan), type: income, line: rev_fees}
+  "210": {name: Bond origination commission, type: income, line: rev_origination}
+  "220": {name: Partner referral income (conveyancing, insurance, bridging), type: income, line: rev_referrals}
+  "230": {name: Other income, type: income, line: rev_other}
+  # --- cost of sales
+  "300": {name: Property portal listings (Property24), type: cost_of_sales, line: cos_portals}
+  "310": {name: Valuations and property data (LOOM, Lightstone), type: cost_of_sales, line: cos_data}
+  "320": {name: WhatsApp and messaging, type: cost_of_sales, line: cos_messaging}
+  # --- operating expenses
+  "400": {name: Marketing and advertising, type: expense, line: ex_marketing}
+  "401": {name: Brand and design, type: expense, line: ex_design}
+  "402": {name: Public relations, type: expense, line: ex_marketing}
+  "404": {name: Bank charges, type: expense, line: ex_bank}
+  "410": {name: Practice oversight (principal property practitioner), type: expense, line: ex_practice}
+  "411": {name: Registrations and licences (PPRA, CIPC, trade mark), type: expense, line: ex_registrations}
+  "412": {name: Professional fees (legal, accounting), type: expense, line: ex_professional}
+  "415": {name: Platform development, type: expense, line: ex_development}
+  "416": {name: Depreciation, type: expense, line: ex_depreciation}
+  "420": {name: Meetings, type: expense, line: ex_general}
+  "429": {name: General expenses, type: expense, line: ex_general}
+  "430": {name: Start-up costs (before incorporation), type: expense, line: ex_startup}
+  "433": {name: Insurance, type: expense, line: ex_general}
+  "453": {name: Office, courier and stationery, type: expense, line: ex_general}
+  "455": {name: Bad debts written off, type: expense, line: ex_general}
+  "478": {name: Staff and contractors, type: expense, line: ex_employees}
+  "485": {name: Software, hosting and subscriptions, type: expense, line: ex_software}
+  "489": {name: Telephone, data and internet, type: expense, line: ex_telephone}
+  "493": {name: Travel, type: expense, line: ex_general}
+  # --- below operating result
+  "270": {name: Interest income, type: other_income, line: interest_income}
+  "437": {name: Interest expense, type: other_expense, line: interest_expense}
+  "505": {name: Income tax, type: tax, line: tax}
+
+pnl:
+  - {section: Revenue}
+  - {line: rev_fees, label: Seller fees (Flex plan)}
+  - {line: rev_origination, label: Bond origination commission}
+  - {line: rev_referrals, label: Partner referral income}
+  - {line: rev_other, label: Other income}
+  - {total: revenue, label: Total revenue, of: [rev_fees, rev_origination, rev_referrals, rev_other]}
+  - {section: Cost of sales}
+  - {line: cos_portals, label: Property portal listings}
+  - {line: cos_data, label: Valuations and property data}
+  - {line: cos_messaging, label: WhatsApp and messaging}
+  - {total: cost_of_sales, label: Total cost of sales, of: [cos_portals, cos_data, cos_messaging]}
+  - {total: gross_profit, label: Gross profit, of: [revenue, -cost_of_sales], strong: true}
+  - {section: Operating expenses}
+  - {line: ex_development, label: Platform development}
+  - {line: ex_software, label: Software, hosting and subscriptions}
+  - {line: ex_marketing, label: Marketing, advertising and PR}
+  - {line: ex_design, label: Brand and design}
+  - {line: ex_practice, label: Practice oversight}
+  - {line: ex_registrations, label: Registrations and licences}
+  - {line: ex_professional, label: Professional fees}
+  - {line: ex_employees, label: Staff and contractors}
+  - {line: ex_telephone, label: Telephone, data and internet}
+  - {line: ex_bank, label: Bank charges}
+  - {line: ex_general, label: General expenses}
+  - {line: ex_startup, label: Start-up costs (before incorporation)}
+  - {line: ex_depreciation, label: Depreciation}
+  - {total: opex, label: Total operating expenses, of: [ex_development, ex_software, ex_marketing, ex_design, ex_practice, ex_registrations, ex_professional, ex_employees, ex_telephone, ex_bank, ex_general, ex_startup, ex_depreciation]}
+  - {total: operating_result, label: Operating result, of: [gross_profit, -opex], strong: true}
+  - {line: interest_income, label: Interest income}
+  - {line: interest_expense, label: Interest expense}
+  - {total: before_tax, label: Result before tax, of: [operating_result, interest_income, -interest_expense]}
+  - {line: tax, label: Income tax}
+  - {total: net_result, label: Net result for the period, of: [before_tax, -tax], strong: true}
+
+balance_sheet:
+  - {section: Current assets}
+  - {line: loans_to_shareholders, label: Loans to founders (loan accounts in debit)}
+  - {line: receivables, label: Trade and other receivables}
+  - {line: cash_business, label: Cash - Capitec Business Account}
+  - {line: cash_paysoft, label: Cash - Paysoft client account}
+  - {total: total_assets, label: Total assets, of: [loans_to_shareholders, receivables, cash_business, cash_paysoft], strong: true}
+  - {section: Equity}
+  - {line: share_capital, label: Share capital}
+  - {line: retained, label: Accumulated loss}
+  - {total: equity, label: Total equity, of: [share_capital, retained]}
+  - {section: Liabilities}
+  - {line: shareholder_loans, label: Loans from founders}
+  - {line: payables, label: Trade payables}
+  - {line: suspense, label: Suspense (transactions awaiting classification)}
+  - {total: liabilities, label: Total liabilities, of: [shareholder_loans, payables, suspense]}
+  - {total: total_equity_liabilities, label: Total equity and liabilities, of: [equity, liabilities], strong: true}

@@ -1,0 +1,51 @@
+name: Books
+
+# Rebuild the management accounts whenever statements, rules or journals change.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "inbox/**"
+      - "config/**"
+      - "journals/**"
+      - "opening/**"
+      - "sales/**"
+      - "review/overrides.yaml"
+      - "review/claude.yaml"
+      - "secretary/**"
+      - "sdbooks/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: books
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build the accounts
+        env:
+          # Capitec protects emailed statements with the account number(s), comma separated
+          STATEMENT_PASSWORDS: ${{ secrets.STATEMENT_PASSWORDS }}
+          # optional: lets Claude classify lines no rule matched
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m sdbooks build
+      - name: Check the books
+        run: python -m pytest -q
+      - name: Commit the new accounts
+        run: |
+          git config user.name "sold-direct-books"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A inbox statements reports review site secretary
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -m "Books: management accounts rebuilt"
+          git push
