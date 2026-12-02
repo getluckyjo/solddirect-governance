@@ -9,6 +9,10 @@
 # notes, history.
 # Owners: Dean (sole director), Johannes, Accountant (to appoint), Secretary (this repository, via Claude).
 # Company: Sold Direct (Pty) Ltd 2026/615735/07, incorporated 3 August 2026, year-end end of February.
+#
+# Sources: the research notes in the SoldDirect repository (context/research_notes/Sold Direct compliance
+# calendar/obligations.md, 02/12/2026) quote each primary source. Business days follow Companies Act
+# s5(3): exclude the first day, include the last, skip weekends and public holidays.
 obligations:
   # ------------------------------------------------------------ Paysoft investment (December 2026)
   - id: sign-resolutions
@@ -17,28 +21,45 @@ obligations:
     law: "Companies Act s16(1)(c), s36, s39, s60, s65(9); MOI art. 2.1(3)"
     owner: Dean and Johannes
     due: 2026-12-04
-    action: Dean and Johannes sign SR-2026-01; Dean signs BR-2026-01. File both in Drive and link them in the resolutions register.
+    action: Dean and Johannes sign SR-2026-01; Dean signs BR-2026-01. File both in Drive (03 Resolutions and minutes) and link them in the resolutions register.
   - id: sign-certificates
     title: Sign share certificates 003 and 004
     area: Companies Act
     law: "Companies Act s51(1)(c)"
     owner: Dean and Johannes
     due: 2026-12-04
-    action: Both sign each certificate (two persons authorised by the board). File the signed copies and the updated securities register in Drive.
+    action: Both sign each certificate (two persons authorised by the board). File the signed copies and the updated securities register in Drive (02 Share capital).
+  - id: affected-company-check
+    title: Confirm the Paysoft subscription does not make Sold Direct an affected company
+    area: Companies Act
+    law: "Companies Act s117-s118 (Takeover Regulations); CIPC beneficial ownership guidance for affected companies"
+    owner: Dean (attorney to confirm)
+    due: 2026-12-11
+    action: Ask the attorney to confirm, before signing, that issuing 15% to Paysoft is an issue, not a transfer of more than 10% within 24 months, so Sold Direct stays a non-affected company and files beneficial ownership through the securities register.
+    source: https://www.cipc.co.za/wp-content/uploads/2025/08/Beneficial-Ownership-AFFECTED-COMPANIES.pdf
   - id: paysoft-agreements
     title: Sign the Paysoft subscription and shareholders' agreements
     area: Agreements
     law: "MOU 02/12/2026 clauses 14-16; term sheet"
     owner: Dean
     due: 2026-12-11
-    action: Sign the definitive agreements and the amended MOI; receive tranche 1 (R272 406). The MOU lapses on 18/12/2026 if not signed.
+    action: Sign the definitive agreements and the amended MOI; receive tranche 1 (R272 406). File them in Drive (05 Paysoft investment). The MOU lapses on 18/12/2026 if not signed.
+  - id: moi-amendment
+    title: File any MOI amendment with CIPC (CoR15.2)
+    area: Companies Act
+    law: "Companies Act s16; Companies Regulations 15(3) and 30(7A)(d) (within 10 business days of the special resolution)"
+    owner: Dean (Secretary prepares)
+    trigger: A special resolution amending the MOI, for example the investor protections in the Paysoft agreements.
+    action: File the CoR15.2 with the amended MOI within 10 business days of the special resolution, then file the accepted notice in Drive (01 Incorporation and MOI).
+    status: not_yet_applicable
+    source: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
   - id: issue-paysoft-shares
     title: Issue Paysoft's shares as each payment arrives
     area: Companies Act
-    law: "Companies Act s38, s40, s50, s51; MOU clause 4"
+    law: "Companies Act s38, s40, s50, s51; Companies Regulation 32(3A) (register updated within 10 business days); MOU clause 4"
     owner: Dean
     trigger: Each Paysoft tranche paid or each quarter's support delivered
-    action: Board resolution issuing the shares for that payment (R85.00 each), certificate, securities register and cap table updated the same day.
+    action: Board resolution issuing the shares for that payment (R85.00 each), certificate, securities register (with beneficial owner details) and cap table updated the same day. Then the beneficial ownership update below.
     status: not_yet_applicable
   - id: paysoft-approvals
     title: Get Paysoft's written approval before any reserved matter
@@ -66,33 +87,41 @@ obligations:
     due: 2027-02-26
     recur: {every: year}
     action: Budget and cash-flow forecast for the year starting 1 March, approved by the board and sent to Paysoft before the year starts.
-
   # ------------------------------------------------------------ CIPC and the Companies Act
-  - id: cipc-annual-return
-    title: CIPC annual return and beneficial ownership confirmation
+  - id: initial-bo-confirmation
+    title: Confirm the initial beneficial ownership filing
     area: Companies Act
-    law: "Companies Act s33(1); Companies Regulation 30 (within 30 business days after the anniversary of incorporation); s56 and Regulation 32A (beneficial ownership)"
-    owner: Dean (Secretary prepares)
-    due: 2027-09-15
-    recur: {every: year, anchor: 2026-08-03, business_days_after: 30}
-    action: Confirm the beneficial ownership filing is current, then file the annual return on the CIPC portal with the financial accountability supplement (or the AFS if the score requires it) and pay the fee. File the CIPC confirmation in Drive.
-    source: https://www.cipc.co.za
-    notes: Late filing adds penalties; two years unfiled lets CIPC deregister the company.
+    law: "Companies Regulations 32(3) and 32B; CIPC: new companies file within 10 business days of incorporation"
+    owner: Dean
+    due: 2026-12-09
+    action: Find the CIPC confirmation of the first beneficial ownership declaration and file it in Drive (04 Directors and beneficial ownership). If it was never filed, file it now; the annual return cannot be submitted without it.
+    notes: "The legal deadline was 18/08/2026 (10 business days after 03/08/2026). The register records a filing on 20/08/2026; this confirms it."
+    source: https://www.cipc.co.za/?page_id=16055
   - id: beneficial-ownership-update
     title: Update beneficial ownership at CIPC after any change
     area: Companies Act
-    law: "Companies Act s56(5A)-(7); Companies Regulation 32A (within 10 business days of the change)"
+    law: "Companies Act s56 and the definition of beneficial owner (General Laws Amendment Act 22 of 2022); Companies Regulations 32(3A) and 32B; CIPC: within 10 business days of the change"
     owner: Dean (Secretary prepares)
-    trigger: "Any issue or transfer of shares that changes who holds 5% or more directly or indirectly, or who controls the company. The first Paysoft share issue (15%) triggers it: list Paysoft's own beneficial owners."
-    action: Update secretary/registers/beneficial_owners.yaml (set update_due), file the change on the CIPC beneficial ownership portal, and file the confirmation in Drive.
+    trigger: "Any issue or transfer of shares that changes who holds 5% or more directly or indirectly, or who controls the company. The first Paysoft share issue (15%) triggers it: look through Paysoft to the natural persons who ultimately own or control 5% or more of Sold Direct."
+    action: Update the securities register and secretary/registers/beneficial_owners.yaml (set update_due to 10 business days after the issue), file the amended declaration with the securities register on CIPC e-Services, and file the confirmation in Drive.
     status: not_yet_applicable
+    notes: "Plan to the stricter CIPC reading: 10 business days from the issue date (shares issued 15/12/2026 means 31/12/2026)."
+    source: https://www.cipc.co.za/?page_id=16055
   - id: director-changes
     title: File director changes with CIPC
     area: Companies Act
-    law: "Companies Act s70(6) (CoR39 within 10 business days)"
+    law: "Companies Act s70(6) and Regulation 30(7A)(e) (CoR39 within 10 business days); Property Practitioners Act s48(2) (every director needs an FFC)"
     owner: Dean (Secretary prepares)
     trigger: Any director appointed, resigning or removed (for example a Paysoft nominee once they hold a Fidelity Fund certificate).
-    action: Board or shareholder resolution, consent to act from the new director, CoR39 on the CIPC portal, update secretary/registers/directors.yaml.
+    action: Board or shareholder resolution, consent to act from the new director, CoR39 on the CIPC portal, update secretary/registers/directors.yaml. A new director needs an FFC before appointment.
+    status: not_yet_applicable
+  - id: registered-office-change
+    title: Notify CIPC and the PPRA of a new address
+    area: Companies Act
+    law: "Companies Act s23(3)-(4); Regulation 30(7A)(c) (CoR21.1 at least 10 business days before); Property Practitioners Act s47(7) (PPRA within 14 days)"
+    owner: Dean
+    trigger: A move of the registered office or a change of the company's contact details.
+    action: File the CoR21.1 at least 10 business days before the move and tell the PPRA within 14 days.
     status: not_yet_applicable
   - id: public-interest-score
     title: Calculate the public interest score and appoint the reviewer
@@ -101,16 +130,28 @@ obligations:
     owner: Accountant
     due: 2027-03-31
     recur: {every: year}
-    action: Work out the score for the year ended 28 February and record it. It decides whether the AFS are audited or independently reviewed. Appoint the independent reviewer (an accounting officer when the score is under 100).
-    notes: "The owner-managed exemption in s30(2A) does not apply: Johannes is a shareholder but not a director, so the AFS need at least an independent review."
+    action: Work out the score for the year ended 28 February and record it. Appoint the independent reviewer (ISRE 2400). Below 100 an accounting officer may review; from 100 it must be a registered auditor or CA.
+    notes: "The owner-managed exemption in s30(2A) does not apply: Johannes is a shareholder but not a director. The PPRA also requires an independent review regardless of revenue. If Sold Direct ever holds more than R5m for others in a trust account, Regulation 28(2)(a) may require an audit; confirm with the auditor."
+    source: https://www.justice.gov.za/legislation/acts/2008-071-reg.pdf
   - id: afs
-    title: Annual financial statements
+    title: Annual financial statements, independently reviewed
     area: Companies Act
-    law: "Companies Act s30(1) (within six months of year-end); MOU clause 8"
+    law: "Companies Act s30(1) (within six months of year-end); Regulation 29; MOU clause 8"
     owner: Accountant
     due: 2027-08-31
     recur: {every: year}
-    action: AFS for the year ended 28 February, compiled and independently reviewed (or audited, per the public interest score), approved by the board, sent to the shareholders and Paysoft, and filed in Drive.
+    action: AFS for the year ended 28 February, independently reviewed, approved by the board, sent to the shareholders and Paysoft, and filed in Drive (09 Financial statements).
+    source: https://www.gov.za/sites/default/files/gcis_document/201409/321214210.pdf
+  - id: cipc-annual-return
+    title: CIPC annual return
+    area: Companies Act
+    law: "Companies Act s33(1); Companies Regulation 30 (within 30 business days after the anniversary of incorporation, 03/08), with the beneficial ownership declaration, a copy of the securities register and the financial accountability supplement"
+    owner: Dean (Secretary prepares)
+    due: 2027-09-15
+    recur: {every: year, anchor: 2026-08-03, business_days_after: 30}
+    action: Confirm beneficial ownership is current, then file the annual return on CIPC e-Services with the securities register and the financial accountability supplement (or the AFS), and pay the fee. File the confirmation in Drive.
+    source: https://www.cipc.co.za/wp-content/uploads/2022/07/FAQ_Annual_Returns_v2_0.pdf
+    notes: Check the current fee and the FAS upload step before filing. Two years unfiled lets CIPC deregister the company.
   - id: board-meetings
     title: Quarterly board meeting with minutes
     area: Governance
@@ -130,116 +171,204 @@ obligations:
     action: Dean declares any personal financial interest in contracts with the company (for example related-party arrangements) at the first board meeting of the year and whenever a new one arises; minute it.
   # ------------------------------------------------------------ SARS
   - id: sars-registration
-    title: Confirm the SARS income tax number and the public officer
+    title: Confirm the SARS income tax number, public officer and tax compliance status
     area: Tax
-    law: "Tax Administration Act s22 and s246 (public officer); Income Tax Act s67"
+    law: "Tax Administration Act s22, s246 (public officer) and s256 (tax compliance status); Income Tax Act s67; Property Practitioners Act s50(a)(vii) (no FFC without tax clearance)"
     owner: Dean
     due: 2026-12-18
-    action: Confirm the company's income tax reference (issued with the CIPC registration), register the company on eFiling, and register Dean as public officer and registered representative. Record the reference in Drive only.
+    action: Confirm the income tax reference, register the company on eFiling, register Dean as public officer and registered representative, and get the tax compliance status PIN the PPRA needs for the FFC. Record references in Drive (06 SARS) only.
   - id: provisional-tax
     title: Provisional tax return (IRP6)
     area: Tax
-    law: "Income Tax Act, Fourth Schedule (provisional tax): first period within six months of the start of the year, second by year-end"
+    law: "Income Tax Act, Fourth Schedule: first period within six months of the start of the year of assessment, second by its last business day"
     owner: Accountant
     due: 2027-01-29
     recur: {every: fixed_dates, dates: [{month: 8, day: 31}, {month: 2, day: 28}], roll: back}
     action: File the IRP6 on eFiling with an estimate of taxable income. While the company makes losses it is a nil return, but it must still be filed.
-    notes: "First year runs from 3 August 2026 to 28 February 2027, so the first period ends on 2 February 2027; filed by 29 January to be safe. Second due 26 February 2027 (28 February is a Sunday). Confirm both with the accountant."
+    notes: "First year: 03/08/2026 to 28/02/2027 (about seven months), so a first period applies and ends 02/02/2027; filed by 29/01/2027 to be safe, and confirm the period SARS has loaded on eFiling. Second due 26/02/2027 (28/02 is a Sunday)."
+    source: https://www.sars.gov.za/types-of-tax/provisional-tax/
+  - id: provisional-tax-topup
+    title: Provisional tax top-up payment (optional)
+    area: Tax
+    law: "Income Tax Act, Fourth Schedule (third, voluntary payment: end of September for a February year-end)"
+    owner: Accountant
+    due: 2027-09-30
+    recur: {every: year, roll: back}
+    action: Only if the AFS show taxable income above the estimates; pay the difference to avoid interest. Nothing to do while the company makes losses.
+    source: https://www.sars.gov.za/types-of-tax/provisional-tax/
   - id: itr14
     title: Company income tax return (ITR14)
     area: Tax
-    law: "Tax Administration Act s25; SARS annual notice (within 12 months of year-end)"
+    law: "Tax Administration Act s25; SARS: within 12 months after the financial year-end"
     owner: Accountant
-    due: 2028-02-29
+    due: 2028-02-28
     recur: {every: year, roll: back}
-    action: File the ITR14 for the year ended 28 February 2027 with the AFS. Keep the assessed loss on record; it carries forward.
+    action: File the ITR14 for the year ended 28 February 2027 with the reviewed AFS. Keep the assessed loss on record; it carries forward.
+    source: https://www.sars.gov.za/faq/faq-when-must-the-itr14-return-be-submitted-to-sars/
   - id: vat-watch
     title: VAT registration when turnover crosses the threshold
     area: Tax
-    law: "VAT Act s23(1) (compulsory registration) and s23(3) (voluntary)"
+    law: "VAT Act s23(1) (compulsory above R2.3 million of taxable supplies in 12 months, from 01/04/2026) and s23(3) (voluntary from R120 000)"
     owner: Johannes
-    trigger: Taxable supplies in any 12 months exceed the compulsory threshold in s23 (check the current amount on the SARS site), or are expected to in the next 12 months.
+    trigger: Taxable supplies in any 12 months exceed R2.3 million, or are expected to in the next 12 months.
     action: Watch the revenue line in the management accounts each month; register within 21 business days of crossing it. Decide with the accountant whether voluntary registration earlier is worth it.
     status: not_yet_applicable
+    source: https://www.sars.gov.za/types-of-tax/value-added-tax/register-for-vat/
   - id: employer-registration
     title: Register as an employer (PAYE, UIF, SDL, COIDA)
     area: Tax and labour
-    law: "Income Tax Act Fourth Schedule para 15 (within 21 business days); Unemployment Insurance Contributions Act; Skills Development Levies Act; COIDA s80"
+    law: "Income Tax Act Fourth Schedule para 15 (PAYE within 21 business days); Unemployment Insurance Contributions Act; Skills Development Levies Act (if payroll will exceed R500 000); COIDA (within 7 days of the first employee)"
     owner: Dean
     trigger: The first employee is hired or the first remuneration is paid.
-    action: Register for PAYE, UIF and SDL on eFiling (EMP101e) and with the Compensation Fund. Then EMP201 by the 7th of every month, EMP501 twice a year and the COIDA return of earnings each year.
+    action: Register for PAYE, UIF and SDL on eFiling and with the Compensation Fund. Then EMP201 by the 7th of every month (or the business day before), the EMP501 reconciliations (interim September to October, annual 1 April to 31 May) and the COIDA return of earnings in the window the Fund sets.
     status: not_yet_applicable
+    source: https://www.sars.gov.za/types-of-tax/pay-as-you-earn/registering/
   # ------------------------------------------------------------ PPRA (estate agency)
   - id: ffc-company-and-dean
     title: Fidelity Fund certificates for the company and Dean
     area: Property Practitioners Act
-    law: "Property Practitioners Act s47 and s48(2) (every director of a property practice must hold an FFC); s56 (no remuneration without one)"
+    law: "Property Practitioners Act s48(1)-(2) (no acting without an FFC; every director needs one), s49 (decided within 30 working days), s50(a)(vii) and (x) (tax clearance and B-BBEE certificate required); Regulation 25.1 (the firm's own FFC)"
     owner: Dean
     due: 2027-03-01
-    action: Follow the PPRA applications paid on 28/10/2026 (R14 793) through to issued certificates for the company and for Dean, file them in Drive and record them in the directors register. No mandate is signed and no commission earned before they are issued.
-    notes: Launch is 1 April 2027.
+    action: Follow the PPRA applications paid on 28/10/2026 (R14 793) through to issued certificates for the company and for Dean, file them in Drive (07 PPRA and FICA), record them in the directors register and display them (s53). No mandate is signed and no commission earned before they are issued.
+    notes: "Acting without an FFC is an offence and any amount received must be repaid (s48(3)-(4)). Launch is 1 April 2027. Ask the PPRA which expiry year the first certificate will carry and whether the fee covers one year or three."
+    source: https://theppra.org.za/licensing-and-registrations/ffc-renewals/
   - id: ffc-renewal
-    title: Renew the Fidelity Fund certificates for the next year
+    title: Renew the Fidelity Fund certificates
     area: Property Practitioners Act
-    law: "Property Practitioners Act s47-48 and the PPRA renewal notice"
+    law: "Property Practitioners Act s47(1) and (3); Regulation 21.1 (before 31 October of the year the certificate expires; the window opens 1 July)"
     owner: Dean
-    due: 2027-10-29
-    recur: {every: year, roll: back}
-    action: Renewal applications for the company and every practitioner, with the current B-BBEE affidavit, tax compliance status and (if a trust account is held) the audited trust account report.
-    notes: Confirm the PPRA's renewal window for 2028 certificates when it is published.
+    trigger: Once the first certificates are issued, set the due date to 31 October of the expiry year printed on them.
+    action: Renewal applications for the company and every practitioner with the latest tax clearance and B-BBEE affidavit. Late applications attract a monthly penalty per practitioner.
+    status: not_yet_applicable
+    source: https://theppra.org.za/public-notice-2027-fidelity-fund-certificate-and-registration-certificate-renewals/
   - id: trust-account-decision
-    title: Decide whether Sold Direct holds trust money
+    title: Trust account or trust account exemption
     area: Property Practitioners Act
-    law: "Property Practitioners Act s54 (trust accounts) and s55 (audit)"
+    law: "Property Practitioners Act s54(1) and (5); Regulations 2.1 and 2.4 (exemption by affidavit; 60 days' notice before receiving any trust money)"
     owner: Dean
-    due: 2027-02-26
-    action: Decide with Gert whether deposits always go straight to the conveyancer (no trust account) or Sold Direct opens a trust account. If it does, open it with the PPRA's approved bank and add the annual trust account audit to this calendar.
+    due: 2027-01-29
+    action: Decide with Gert whether deposits always go to the conveyancer. If so, file the exemption affidavit with the PPRA, with the undertaking to give 60 days' notice before ever receiving trust money. If not, open the trust account, appoint an auditor at once and give the PPRA both sets of details.
+    notes: With the exemption the PPRA still requires independently reviewed AFS each year (see the PPRA audit submission).
+    source: https://www.gov.za/sites/default/files/gcis_document/202201/45735pr47.pdf
+  - id: ppra-audit-submission
+    title: Submit the reviewed AFS (and any trust account audit) to the PPRA
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s54(5)(b) and (6); PPRA audit compliance (within six months of year-end, on the Auditors Portal)"
+    owner: Accountant
+    due: 2027-08-31
+    recur: {every: year}
+    action: The reviewer (or auditor, if a trust account is held) submits the report on the PPRA Auditors Portal. Late submission costs R20 a day for up to three months, then a compliance notice; the company is liable, not the auditor.
+    source: https://theppra.org.za/compliance-and-investigations/audit-compliance/
+  - id: ppra-cpd
+    title: Continuing professional development for each practitioner
+    area: Property Practitioners Act
+    law: "Property Practitioners Regulations 33.5 (at least 4 modules a year, 12 per rolling three-year cycle)"
+    owner: Dean
+    due: 2027-12-31
+    recur: {every: year}
+    action: Each full-status practitioner completes at least four CPD modules in the year; keep the certificates in Drive (07 PPRA and FICA). Candidates are excluded.
+    status: not_yet_applicable
+    notes: Starts in the first year of the FFC.
+  - id: candidate-practitioners
+    title: Onboard candidate practitioners
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s48(1)(b); Regulations 33.4 (supervision, 180 days before the PDE); PPRA practice note on professional competency certification (from 01/10/2026)"
+    owner: Dean
+    trigger: The first candidate practitioner is hired in 2027.
+    action: Each candidate gets an FFC before acting, discloses candidate status and works under Dean's supervision. Read the PPRA practice note first.
+    status: not_yet_applicable
+    source: https://theppra.org.za/practice-note-implementation-of-the-ppra-professional-competency-certification-for-property-practitioner-candidates/
+  - id: every-mandate
+    title: Every mandate - disclosure form, FICA checks and the CPA expiry notice
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s67 (mandatory disclosure form) and s55 (records five years); FIC Act s21 and s28A (due diligence and sanctions screening); Consumer Protection Act s14 (fixed-term agreements with individuals)"
+    owner: Dean
+    trigger: Each new seller mandate (from launch).
+    action: "No mandate without the seller's signed mandatory disclosure form; give a copy to buyers. Verify and screen the seller before the mandate. For exclusive mandates with individuals: the seller may cancel on 20 business days' notice, and the expiry notice goes out 40 to 80 business days before the term ends. The platform should automate the reminder."
+    status: not_yet_applicable
+    source: https://www.gov.za/sites/default/files/32186_467.pdf
+  - id: firm-name-rule
+    title: Market only under the registered firm name
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s48(1)(a); PPRA communique on \"powered by\" (22/09/2026)"
+    owner: Johannes
+    trigger: Any listing, WhatsApp template, website or partner co-branding.
+    action: Every listing, message and site names Sold Direct (Pty) Ltd as the registered firm. No "powered by", "supported by" or "in partnership with" wording that suggests a separate unregistered agency.
+    status: not_yet_applicable
+    source: https://theppra.org.za/communique-clarifying-the-use-of-powered-by/
   - id: bbbee-affidavit
-    title: B-BBEE sworn affidavit (EME)
+    title: B-BBEE sworn affidavit (EME, property sector)
     area: B-BBEE
-    law: "B-BBEE Codes of Good Practice (exempted micro-enterprise, turnover under R10 million); required for the FFC"
+    law: "Amended Property Sector Code para 8.2 and 8.6 (estate agency EME below R2.5 million turnover; sworn affidavit each year); Property Practitioners Act s50(a)(x)"
     owner: Dean
     due: 2026-12-18
     recur: {every: year}
-    action: Confirm the affidavit filed with the FFC application is on file in Drive and note its date. Renew it each year (it is valid for 12 months) before it lapses.
+    action: Confirm the affidavit filed with the FFC application uses the property sector template, note the date it was commissioned and file it in Drive. Renew it before 12 months from that date.
+    notes: Valid for 12 months from the commissioner's signature; set the next due date from that date once known.
+    source: https://bbbeecommission.co.za/wp-content/uploads/2017/12/Amended-Property-Sector-Codes-of-Good-Practice_1-1.pdf
   # ------------------------------------------------------------ FICA (estate agents are accountable institutions)
   - id: fic-registration
     title: Register with the Financial Intelligence Centre (goAML)
     area: FICA
-    law: "Financial Intelligence Centre Act s43B; Schedule 1 (property practitioners are accountable institutions)"
+    law: "Financial Intelligence Centre Act s43B; Schedule 1 item 3; FIC PCC 5D (estate agencies register per FFC, within 90 days of commencing business)"
     owner: Dean
-    due: 2027-03-01
-    action: Register Sold Direct and its compliance officer on goAML before the first mandate. File the registration confirmation in Drive.
+    due: 2026-12-18
+    action: Ask the FIC contact centre whether the 90 days run from incorporation or from the FFC, and record the answer here. Register on goAML as soon as the FFC number is available, and file the confirmation in Drive.
+    notes: "If the clock runs from incorporation (03/08/2026), 90 days ended on 01/11/2026, so ask now."
+    source: https://www.fic.gov.za/faq/
   - id: fica-rmcp
     title: Risk management and compliance programme, compliance officer and training
     area: FICA
-    law: "FIC Act s42 (RMCP), s42A (compliance officer), s43 (training), s21-s24 (customer due diligence and records), s28-s29 (cash and suspicious transaction reports), s26B (targeted financial sanctions)"
+    law: "FIC Act s42 (RMCP), s42A (compliance officer), s43 (training), s21-s24 (due diligence and records), s26A-s28A (sanctions screening), s28 (cash over R49 999.99 within 3 business days), s29 (suspicious transactions within 15 business days)"
     owner: Dean
     due: 2027-03-01
     recur: {every: year}
     action: Board-approved RMCP covering how sellers and buyers are identified and verified in the WhatsApp flows, sanctions screening, record keeping for five years and reporting. Appoint the compliance officer. Train everyone who handles clients before launch and each year after.
+    source: https://www.fic.gov.za/wp-content/uploads/2023/09/2022.12-CG-FIC-Act-reference-guide.pdf
+  - id: fic-rcr
+    title: FIC risk and compliance return
+    area: FICA
+    law: "FIC Act s45B; FIC directives (the 2026 return, Directive 11, covered 01/04/2023 to 31/03/2026)"
+    owner: Dean
+    trigger: The FIC issues a new directive calling for a risk and compliance return.
+    action: File the return by the directive's deadline. The 2026 return did not apply (the company did not exist yet).
+    status: not_yet_applicable
+    source: https://www.fic.gov.za/risk-and-compliance-return-submissions/
   # ------------------------------------------------------------ POPIA and PAIA
   - id: information-officer
     title: Register the Information Officer with the Information Regulator
     area: POPIA
-    law: "POPIA s55-s56; POPIA Regulations reg 4"
+    law: "POPIA s55(2) and s56; POPIA Regulations reg 4"
     owner: Dean
     due: 2026-12-18
-    action: Register Dean as Information Officer (and Johannes as deputy) on the Information Regulator's portal; file the confirmation in Drive.
-    notes: The website and the waitlist already collect personal information.
+    action: Register Dean as Information Officer (and Johannes as deputy) on the Information Regulator's eServices portal; file the confirmation in Drive (08 POPIA and PAIA).
+    notes: The website and the waitlist already collect personal information, so this is due now.
+    source: https://inforegulator.org.za/popia/
   - id: paia-manual
     title: Publish the PAIA manual
     area: PAIA
-    law: "Promotion of Access to Information Act s51"
+    law: "Promotion of Access to Information Act s51 (every private body since 01/01/2022)"
     owner: Johannes
-    due: 2027-01-29
+    due: 2026-12-18
     recur: {every: year}
-    action: Publish the PAIA manual on solddirect.co.za (categories of records, how to request them, the POPIA processing purposes) and review it each year.
+    action: Publish the PAIA manual on solddirect.co.za and keep a copy at the registered office (categories of records, how to request them, the POPIA processing purposes). Review it each year.
+    source: https://inforegulator.org.za/wp-content/uploads/2020/07/PAIA-Guide-English_20210905.pdf
+  - id: paia-annual-report
+    title: PAIA annual report to the Information Regulator
+    area: PAIA
+    law: "Promotion of Access to Information Act s83(4) (portal opens 1 April; deadline 30 June)"
+    owner: Dean
+    due: 2027-06-30
+    recur: {every: year, roll: back}
+    action: Submit the annual report on requests for access received (nil if none) on the Regulator's portal.
+    source: https://inforegulator.org.za/paia-annual-report/
   - id: popia-breach
     title: Report a personal information breach
     area: POPIA
-    law: "POPIA s22 (as soon as reasonably possible)"
+    law: "POPIA s22 (as soon as reasonably possible; every compromise, whatever its risk)"
     owner: Dean
     trigger: Any reasonable belief that personal information was accessed or acquired without authority.
-    action: Notify the Information Regulator (form SCN1) and the affected people as soon as reasonably possible, and log it.
+    action: Notify the Information Regulator on its eServices portal and the affected people as soon as reasonably possible, and log it.
     status: not_yet_applicable
+    source: https://inforegulator.org.za/popia/

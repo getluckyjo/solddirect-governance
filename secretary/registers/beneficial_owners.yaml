@@ -1,6 +1,8 @@
-# Beneficial ownership (Companies Act s56(5A)-(7) and Regulation 32A; CIPC filing). Each natural person
-# who holds 5% or more of the shares directly or indirectly, or who controls the company.
-filed_with_cipc: 2026-08-20
+# Beneficial ownership (Companies Act s56 and the definition of beneficial owner inserted by the General
+# Laws Amendment Act 22 of 2022; Companies Regulations 32(3)(b), 32(3A) and 32B). Each natural person who
+# holds 5% or more directly or indirectly (looking through any company), or who controls the company.
+# Changes: register updated and CIPC filing within 10 business days of the change.
+filed_with_cipc: 2026-08-20       # to confirm with the CIPC confirmation (legal deadline 18/08/2026)
 owners:
   - {name: Dean Kruger, interest: "50% direct", control: "sole director"}
   - {name: Johannes le Roux, interest: "50% direct"}
