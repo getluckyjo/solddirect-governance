@@ -39,7 +39,7 @@ Costs are shown as positive numbers; a loss is in brackets.
 |---|---:|---:|---:|---:|
 
 ## Notes on the figures
-- **Going concern.** At 31 October 2026 the company had R0 in the bank. It has not started trading: it launches on 1 April 2027. Its costs so far have been paid by its founders (R25 974 owed to them). Paysoft (Pty) Ltd has agreed to invest R1.5 million for 15% (R800 000 in cash in tranches from December 2026 to March 2027 and R700 000 in support over 24 months), and the company is raising a R1 million seed round. The accounts are prepared on a going-concern basis, which depends on that funding.
+- **Going concern.** At 31 October 2026 the company had R0 in the bank. It has not started trading: it launches on 1 April 2027. Its costs so far have been paid by its founders (R25 974 owed to them). Paysoft (Pty) Ltd has agreed to invest R1.5 million for 15%: R800 000 in cash and R700 000 in support over 24 months. Of the cash, R355 640 is operating capital for the launch budget, paid in tranches from December 2026 to March 2027, and R444 360 pays for building the platform, released against development milestones to April 2027. The company plans to raise a seed round after its first three months of trading. The accounts are prepared on a going-concern basis, which depends on that funding.
 - **Costs paid by the founders.** Software, hosting, domains and internet from June to October 2026 were paid by Johannes le Roux, most of them on Get Lucky Golf Club's account, and are owed to him until the company reimburses him from the first Paysoft tranche. To confirm with the accountant whether the part Get Lucky paid is owed to Get Lucky rather than to Johannes.
 
 ## Balance sheet
