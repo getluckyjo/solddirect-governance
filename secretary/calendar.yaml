@@ -230,7 +230,7 @@ obligations:
     law: "Property Practitioners Act s48(1)-(2) (no acting without an FFC; every director needs one), s49 (decided within 30 working days), s50(a)(vii) and (x) (tax clearance and B-BBEE certificate required); Regulation 25.1 (the firm's own FFC)"
     owner: Dean
     due: 2027-03-01
-    action: Follow the PPRA applications paid on 28/10/2026 (R14 793) through to issued certificates for the company and for Dean, file them in Drive (07 PPRA and FICA), record them in the directors register and display them (s53). No mandate is signed and no commission earned before they are issued. The applications were lodged through Mbali as principal on Gert's introduction. Gert's proposed monthly fee was never signed; he is offered R10,000 a registered sale as a practitioner instead (answer by 11/12/2026). Ask Mbali first whether she stays on as our principal directly; if not, ask the PPRA how to link our own principal to the pending application and what it costs. Appoint the principal by 31/01/2027.
+    action: Follow the PPRA applications paid on 28/10/2026 (R14 793) through to issued certificates for the company and for Dean, file them in Drive (07 PPRA and FICA), record them in the directors register and display them (s53). No mandate is signed and no commission earned before they are issued. The applications were lodged through Mbali as principal on Gert's introduction. Mbali stays on as our principal at R5,000 a month, paid monthly and contracted directly with Sold Direct. Sign the principal agency agreement (the PPRA template on her list of 28/10/2026) with her by 31/01/2027, file it with the application, and ask the PPRA whether anything else changes now that she is contracted directly rather than through Gert. Gert's proposed monthly fee was never signed; he is offered R10,000 a registered sale as a practitioner instead (answer by 11/12/2026).
     notes: "Acting without an FFC is an offence and any amount received must be repaid (s48(3)-(4)). Launch is 1 April 2027. Ask the PPRA which expiry year the first certificate will carry and whether the fee covers one year or three."
     source: https://theppra.org.za/licensing-and-registrations/ffc-renewals/
   - id: ffc-renewal
@@ -248,7 +248,7 @@ obligations:
     law: "Property Practitioners Act s54(1) and (5); Regulations 2.1 and 2.4 (exemption by affidavit; 60 days' notice before receiving any trust money)"
     owner: Dean
     due: 2027-01-29
-    action: Decide with our principal whether deposits always go to the conveyancer. If so, file the exemption affidavit with the PPRA, with the undertaking to give 60 days' notice before ever receiving trust money. If not, open the trust account, appoint an auditor at once and give the PPRA both sets of details.
+    action: Decide with Mbali (our principal) whether deposits always go to the conveyancer. If so, file the exemption affidavit with the PPRA, with the undertaking to give 60 days' notice before ever receiving trust money. If not, open the trust account, appoint an auditor at once and give the PPRA both sets of details.
     notes: With the exemption the PPRA still requires independently reviewed AFS each year (see the PPRA audit submission).
     source: https://www.gov.za/sites/default/files/gcis_document/202201/45735pr47.pdf
   - id: ppra-audit-submission
@@ -387,7 +387,7 @@ obligations:
     law: "Not compulsory: Property Practitioners Act s57 lets the Minister prescribe indemnity insurance, and the 2022 Regulations do not. The Fidelity Fund covers theft of trust money only, not negligence."
     owner: Johannes
     due: 2027-01-29
-    action: Send the broker brief to two or three brokers in the first week of January and collect quotes for professional indemnity (R2.5m and R5m), cyber and POPIA liability (R1m and R2.5m), directors' and officers' liability (R2.5m and R5m) and optional public liability. Ask our new principal whether they carry their own professional indemnity, or need Sold Direct's.
+    action: Send the broker brief to two or three brokers in the first week of January and collect quotes for professional indemnity (R2.5m and R5m), cyber and POPIA liability (R1m and R2.5m), directors' and officers' liability (R2.5m and R5m) and optional public liability. Ask Mbali (our principal) whether she carries her own professional indemnity, or needs Sold Direct's.
     source: https://www.saflii.org/za/legis/consol_act/ppa2019300/
     notes: "Brief (Claude Doc: https://claude.ai/artifact/VR7z7apH1hwmNhBYTdeDcQ) sent to Indwe Risk Services (Joe Szemerei, Petria Ehlers) on 03/12/2026, asking for quotes by 29/01/2027. Chase Indwe in mid-January if nothing has come back."
   - id: insurance-cover
