@@ -381,7 +381,7 @@ obligations:
     due: 2027-01-29
     action: Send the broker brief to two or three brokers in the first week of January and collect quotes for professional indemnity (R2.5m and R5m), cyber and POPIA liability (R1m and R2.5m), directors' and officers' liability (R2.5m and R5m) and optional public liability. Ask Gert whether his supervision arrangement needs Sold Direct to carry professional indemnity.
     source: https://www.saflii.org/za/legis/consol_act/ppa2019300/
-    notes: "Broker brief (Claude Doc): https://claude.ai/artifact/VR7z7apH1hwmNhBYTdeDcQ"
+    notes: "Brief (Claude Doc: https://claude.ai/artifact/VR7z7apH1hwmNhBYTdeDcQ) sent to Indwe Risk Services (Joe Szemerei, Petria Ehlers) on 03/12/2026, asking for quotes by 29/01/2027. Chase Indwe in mid-January if nothing has come back."
   - id: insurance-cover
     title: Professional indemnity, cyber and D&O cover in place before the first mandate
     area: Insurance
