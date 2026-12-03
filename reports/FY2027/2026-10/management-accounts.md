@@ -105,4 +105,4 @@ Each bill is a cost of the month it belongs to and is owed (trade payables) unti
 ## Needs your eye
 - Costs paid by Johannes le Roux for Sold Direct from June to October 2026 (R25 973.75), from the receipts in the "Spent to date" sheet of context/funding/Sold-Direct-Funding-to-Launch.xlsx in the SoldDirect repository: Claude at 36% of each bill (Sold Direct's share), Vercel, Railway, Resend, Firecrawl, Twilio, Google Workspace and the two domains at 100%, and internet and phone at an estimated R1 500 a month. R16 876.69 of it was billed to Get Lucky Golf Club's account, R599.86 to Johannes's personal account, R997.20 to the Sold Direct Google account and R7 500 is the internet estimate. All of it is credited to Johannes's loan account until reimbursed from the first Paysoft tranche (term sheet, operating capital O1).
 
-_Generated 02 December 2026 from 0 bank statements and 0 bank lines._
+_Generated 03 December 2026 from 0 bank statements and 0 bank lines._
