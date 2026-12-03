@@ -277,20 +277,31 @@ def sheet_rows() -> list[list]:
 
 def mark_done(item_id: str, on: date, evidence: str = "") -> str:
     """Record that an obligation was met and roll a recurring one to its next due date.
-    Edits secretary/calendar.yaml in place (keeps the file's order)."""
-    data = yaml.safe_load(CAL.read_text())
+    Rewrites only that item's block in secretary/calendar.yaml, so the file's comments,
+    section headings and order stay as they are."""
+    import re
+
+    text = CAL.read_text()
+    data = yaml.safe_load(text)
     for raw in data["obligations"]:
-        if raw["id"] == item_id:
-            it = Item(**raw)
-            raw.setdefault("history", []).append({"due": it.due, "done": on, **({"evidence": evidence} if evidence else {})})
-            nxt = it.next_after(on)
-            if nxt:
-                raw["due"] = nxt
-                raw["status"] = "open"
-            else:
-                raw["status"] = "done"
-            if evidence:
-                raw["evidence"] = evidence
-            CAL.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True, width=110))
-            return f"{item_id}: done on {on:%d/%m/%Y}" + (f"; next due {nxt:%d/%m/%Y}" if nxt else "")
+        if raw["id"] != item_id:
+            continue
+        it = Item(**raw)
+        raw.setdefault("history", []).append({"due": it.due, "done": on, **({"evidence": evidence} if evidence else {})})
+        nxt = it.next_after(on)
+        if nxt:
+            raw["due"] = nxt
+            raw["status"] = "open"
+        else:
+            raw["status"] = "done"
+        if evidence:
+            raw["evidence"] = evidence
+        # the item's block: its "- id:" line and every line indented under it
+        m = re.search(rf"^(?P<ind> *)- id: {re.escape(item_id)}\n(?:(?P=ind)  .*\n?)*", text, re.M)
+        if not m:
+            raise ValueError(f"secretary/calendar.yaml: could not find the block for {item_id}")
+        block = yaml.safe_dump([raw], sort_keys=False, allow_unicode=True, width=110)
+        block = "".join(m["ind"] + ln if ln.strip() else ln for ln in block.splitlines(True))
+        CAL.write_text(text[:m.start()] + block + text[m.end():])
+        return f"{item_id}: done on {on:%d/%m/%Y}" + (f"; next due {nxt:%d/%m/%Y}" if nxt else "")
     raise KeyError(item_id)

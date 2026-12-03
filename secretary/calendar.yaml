@@ -348,12 +348,20 @@ obligations:
   - id: paia-manual
     title: Publish the PAIA manual
     area: PAIA
-    law: "Promotion of Access to Information Act s51 (every private body since 01/01/2022)"
+    law: Promotion of Access to Information Act s51 (every private body since 01/01/2022)
     owner: Johannes
-    due: 2026-12-18
-    recur: {every: year}
-    action: Publish the PAIA manual on solddirect.co.za and keep a copy at the registered office (categories of records, how to request them, the POPIA processing purposes). Review it each year.
+    due: 2027-12-18
+    recur:
+      every: year
+    action: Publish the PAIA manual on solddirect.co.za and keep a copy at the registered office (categories of records,
+      how to request them, the POPIA processing purposes). Review it each year.
     source: https://inforegulator.org.za/wp-content/uploads/2020/07/PAIA-Guide-English_20210905.pdf
+    history:
+    - due: 2026-12-18
+      done: 2026-12-03
+      evidence: https://www.solddirect.co.za/paia
+    status: open
+    evidence: https://www.solddirect.co.za/paia
   - id: paia-annual-report
     title: PAIA annual report to the Information Regulator
     area: PAIA

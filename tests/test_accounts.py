@@ -219,3 +219,20 @@ def test_sheet_rows_list_every_obligation_once():
     assert sorted(titles) == sorted(i.title for i in secretary.load())
     dated = [r for r in rows[1:] if r[0] and r[0][0].isdigit()]
     assert all(r[1].startswith('=IF(I') for r in dated)
+
+
+def test_marking_done_keeps_the_calendar_comments(tmp_path, monkeypatch):
+    cal = tmp_path / "calendar.yaml"
+    cal.write_text(
+        "# header comment\nobligations:\n"
+        "  # ---- section one\n"
+        "  - id: a\n    title: A\n    area: x\n    law: l\n    owner: o\n    due: 2027-01-29\n    recur: {every: year}\n"
+        "  # ---- section two\n"
+        "  - id: b\n    title: B\n    area: x\n    law: l\n    owner: o\n    due: 2027-02-26\n")
+    monkeypatch.setattr(secretary, "CAL", cal)
+    secretary.mark_done("a", date(2027, 1, 20), "link")
+    text = cal.read_text()
+    assert "# header comment" in text and "# ---- section one" in text and "# ---- section two" in text
+    data = {o["id"]: o for o in yaml.safe_load(text)["obligations"]}
+    assert data["a"]["due"] == date(2028, 1, 29) and data["a"]["evidence"] == "link"
+    assert data["b"]["due"] == date(2027, 2, 26)
