@@ -230,9 +230,46 @@ obligations:
     law: "Property Practitioners Act s48(1)-(2) (no acting without an FFC; every director needs one), s49 (decided within 30 working days), s50(a)(vii) and (x) (tax clearance and B-BBEE certificate required); Regulation 25.1 (the firm's own FFC)"
     owner: Dean
     due: 2027-03-01
-    action: Follow the PPRA applications paid on 28/10/2026 (R14 793) through to issued certificates for the company and for Dean, file them in Drive (07 PPRA and FICA), record them in the directors register and display them (s53). No mandate is signed and no commission earned before they are issued. The applications were lodged through Mbali as principal on Gert's introduction. Mbali stays on as our principal at R5,000 a month, contracted directly with Sold Direct, with her first six months (February to July 2027, R30,000) paid upfront on 15/02/2027 from Paysoft's February tranche and a refund of unused months in the agreement. Sign the principal agency agreement (the PPRA template on her list of 28/10/2026) with her by 31/01/2027, file it with the application, and ask the PPRA in writing whether the principal must also be a director of Sold Direct (its licensing FAQ asks for CIPC documents showing the principal's directorship). If so, appoint her by board resolution, file the CoR39 within 10 business days (s70(6)) and get Paysoft's written approval first, as paying a director is a related-party deal (MOU clause 7). If she declines, the backup is Kapstadt International Properties (two principals in Gardens), then Rent-a-Principal (from R12 500 a month; its principal joins the board). Gert's proposed monthly fee was never signed; he is offered R10,000 a registered sale as a practitioner instead (answer by 11/12/2026).
+    action: Follow the PPRA applications paid on 28/10/2026 (R14 793) through to issued certificates for the company and for Dean, file them in Drive (07 PPRA and FICA), record them in the directors register and display them (s53). No mandate is signed and no commission earned before they are issued. The applications were lodged through Mbali as principal on Gert's introduction. Mbali stays on as our principal at R5,000 a month, contracted directly with Sold Direct, with her first six months (February to July 2027, R30,000) paid upfront on 15/02/2027 from Paysoft's February tranche and a refund of unused months in the agreement. Sign the principal agency agreement (the PPRA template on her list of 28/10/2026) with her by 31/01/2027, file it with the application, and ask the PPRA in writing (in the letter with Dean's director exemption, below) whether the principal must also be a director of Sold Direct (its licensing FAQ asks for CIPC documents showing the principal's directorship). Dean's own certificate is a candidate FFC until he qualifies (see his route below); it should issue by about 12/02/2027 for him to write the PDE 4 in August. If so, appoint her by board resolution, file the CoR39 within 10 business days (s70(6)) and get Paysoft's written approval first, as paying a director is a related-party deal (MOU clause 7). If she declines, the backup is Kapstadt International Properties (two principals in Gardens), then Rent-a-Principal (from R12 500 a month; its principal joins the board). Gert's proposed monthly fee was never signed; he is offered R10,000 a registered sale as a practitioner instead (answer by 11/12/2026).
     notes: "Acting without an FFC is an offence and any amount received must be repaid (s48(3)-(4)). Launch is 1 April 2027. Ask the PPRA which expiry year the first certificate will carry and whether the fee covers one year or three. Principal as director: the PPRA licensing FAQ (updated 13/11/2025) asks for a company resolution and CIPC documents showing the new principal's directorship; the MyPPRA portal terms (clause 14.1) allow a principal to be linked to several firms. Not yet confirmed by the PPRA for our case. https://theppra.org.za/faqs/faq-licensing/"
     source: https://theppra.org.za/licensing-and-registrations/ffc-renewals/
+  # Dean's route to principal (UCT architecture degree; principal about Q1-Q2 2028)
+  - id: dean-equivalency-exemption
+    title: Apply for Dean's equivalency exemption (NQF 4 and NQF 5)
+    area: Property Practitioners Act
+    law: "Property Practitioners Regulations 33.1.2 (exemption by virtue of an existing qualification); PPRA Schedule of Fees 2026/27 (R3 993 for both levels)"
+    owner: Dean
+    due: 2026-12-11
+    action: "Apply to the PPRA (exemptions@theppra.org.za) for exemption from both the NQF 4 and NQF 5 real estate qualifications on the strength of Dean's UCT architecture degree, in one application. Send recently certified copies of the degree certificate, the academic transcript, the matric certificate and his ID, his CV and proof of payment with his 7-digit PPRA reference. File the PPRA's letter in Drive (07 PPRA and FICA) and check it shows on MyPPRA before he registers for the PDE 4."
+    notes: "The exemption replaces both real estate courses, so Dean writes only the PDE 4 and PDE 5. The PPRA decides each application against its equivalency matrices (locked downloads; not read). Property Principal Services (12/10/2026) gives the minimums as an NQF 6 qualification of at least three years for NQF 4 and an NQF 7 qualification of at least three years for NQF 5; a three-year bachelor's degree is NQF 7, so the level is met and relevance is the PPRA's call. Decisions take about 6-8 weeks. If refused, the fallback is the FETC: Real Estate (59097), open to new learners until 30/06/2028; the Occupational Certificate (118714) closes to new learners on 31/12/2026."
+    source: https://theppra.org.za/education/equivalency-exemptions/
+  - id: dean-director-exemption
+    title: Dean's director exemption (reg 41.17) and the PPRA letter on the principal
+    area: Property Practitioners Act
+    law: "Property Practitioners Act s4 (exemptions, at most three years) and s48(1)(b) and (2); Regulations, Schedule 1: 41.17 (directors not concerned with the oversight of practitioners), 41.4 and 41.6 (decided within 60 working days, deemed granted if late), 41.13 (may be lodged with the FFC application)"
+    owner: Dean
+    due: 2026-12-18
+    action: "Lodge a section 4 application (R2 200) for Dean under regulation 41.17, using the PPRA's standard letter for non-executive directors, alongside the firm's FFC application. In the same letter ask the PPRA (1) whether the principal must also be a director of Sold Direct and (2) whether Dean, as a director with this exemption, holds a candidate FFC while he qualifies. File the application and the PPRA's answer in Drive (07 PPRA and FICA)."
+    notes: "The Act defines a principal as a director who is a property practitioner, and Dean is not yet qualified as one. Regulation 41.17 says the exemption 'should ordinarily be granted' to a director 'not directly concerned with the management and oversight of individual property practitioners'. Mbali, as principal, oversees the practitioners; the application must describe Dean's real role. His title is Managing Director, and the PPRA guidance note of 26/11/2026 names managing directors, and anyone named in branding, among those who need an FFC, so the exemption is not certain; the candidate FFC covers that rule. No published 41.17 decision for a company's only executive director has been read. The exemption falls away once Dean registers as principal."
+    source: https://theppra.org.za/licensing-and-registrations/section-4-exemptions/
+  - id: dean-pde4
+    title: Dean writes the PDE 4
+    area: Property Practitioners Act
+    law: "Property Practitioners Regulations 33.2.4 (at least four sittings a year) and 33.4.5 (no more than 180 days as a candidate without the PPRA's consent, then the PDE); PPRA communique 29/10/2026 (180 days holding an FFC before the PDE)"
+    owner: Dean
+    due: 2027-07-30
+    action: "Register and pay on MyPPRA for the August 2027 sitting once registration opens (about 1 July), with the equivalency exemption on his profile and Mbali's signed letter confirming the six practical modules. Buy the study guide early. When the results arrive (6-8 weeks), apply for non-principal status."
+    notes: "PDE dates after 11/02/2027 are not yet published; in 2026 registration ran 1-31 July for a mid-August sitting. Dean must have held his candidate FFC for 180 days first, so it must issue by about 12/02/2027; a later certificate moves the PDE 4 to November. Fees (2026/27, rising each 1 April): PDE 4 R1 562, study guide R1 329, status upgrade R2 865 plus R704 admin. After the upgrade, regulation 33.3.1 requires six months of co-signed mandates and sale agreements."
+    source: https://theppra.org.za/education/pde/pde-calendar-of-dates/
+  - id: dean-pde5-principal
+    title: Dean writes the PDE 5 and registers as principal
+    area: Property Practitioners Act
+    law: "Property Practitioners Regulations 33.2.2 (qualify as a non-principal first, then the principal exam); PPRA registration FAQ (principal: NQF 4 and PDE 4, NQF 5 and PDE 5)"
+    owner: Dean
+    due: 2027-10-29
+    action: "Once his non-principal status shows on MyPPRA, register for the November 2027 sitting (registration closed on 31 October in 2026); if the PDE 4 results come too late, take the February 2028 sitting. When he passes, register Dean as principal (R2 865) and decide with Mbali whether she stays on as a practitioner or steps down as director (CoR39 within 10 business days)."
+    notes: "Fees (2026/27): PDE 5 R2 045, study guide R1 852. Principal at about Q1 2028 (November sitting) or Q2 2028 (February sitting). Mbali's principal fee runs until then."
+    source: https://theppra.org.za/faqs/faq-registration/
   - id: ffc-renewal
     title: Renew the Fidelity Fund certificates
     area: Property Practitioners Act
@@ -276,7 +313,7 @@ obligations:
     law: "Property Practitioners Act s48(1)(b); Regulations 33.4 (supervision, 180 days before the PDE); PPRA practice note on professional competency certification (from 01/10/2026)"
     owner: Dean
     trigger: The first candidate practitioner is hired in 2027.
-    action: Each candidate gets an FFC before acting, discloses candidate status and works under Dean's supervision. Read the PPRA practice note first.
+    action: Each candidate gets an FFC before acting, discloses candidate status and works under the active supervision of a qualified practitioner past the six-month restriction (Mbali until Dean registers as principal). Read the PPRA practice note first.
     status: not_yet_applicable
     source: https://theppra.org.za/practice-note-implementation-of-the-ppra-professional-competency-certification-for-property-practitioner-candidates/
   - id: every-mandate
