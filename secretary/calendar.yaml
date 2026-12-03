@@ -372,3 +372,22 @@ obligations:
     action: Notify the Information Regulator on its eServices portal and the affected people as soon as reasonably possible, and log it.
     status: not_yet_applicable
     source: https://inforegulator.org.za/popia/
+  # ------------------------------------------------------------ insurance
+  - id: insurance-quotes
+    title: Get broker quotes for professional indemnity, cyber and D&O cover
+    area: Insurance
+    law: "Not compulsory: Property Practitioners Act s57 lets the Minister prescribe indemnity insurance, and the 2022 Regulations do not. The Fidelity Fund covers theft of trust money only, not negligence."
+    owner: Johannes
+    due: 2027-01-29
+    action: Send the broker brief to two or three brokers in the first week of January and collect quotes for professional indemnity (R2.5m and R5m), cyber and POPIA liability (R1m and R2.5m), directors' and officers' liability (R2.5m and R5m) and optional public liability. Ask Gert whether his supervision arrangement needs Sold Direct to carry professional indemnity.
+    source: https://www.saflii.org/za/legis/consol_act/ppa2019300/
+    notes: "Broker brief (Claude Doc): https://claude.ai/artifact/VR7z7apH1hwmNhBYTdeDcQ"
+  - id: insurance-cover
+    title: Professional indemnity, cyber and D&O cover in place before the first mandate
+    area: Insurance
+    law: "Not compulsory (Property Practitioners Act s57 not yet prescribed); needed to protect clients, Dean as sole director and the company from launch on 01/04/2027"
+    owner: Dean
+    due: 2027-03-01
+    recur: {every: year}
+    action: Choose the quotes by mid-February, accept them as a board decision, pay the first premium and file the policy schedules in Drive (10 Contracts and partners). Renew every year without a gap; the covers are claims-made, so a lapse leaves earlier work uninsured.
+    notes: "The model budgets R700 000 for legal, compliance and insurance in year one, but the funding-to-launch workbook has no insurance line. If the premium falls outside the approved budget, get Paysoft's written approval first (MOU clause 7)."
