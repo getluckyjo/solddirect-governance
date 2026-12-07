@@ -98,9 +98,9 @@ Each bill is a cost of the month it belongs to and is owed (trade payables) unti
 
 | Supplier | Bill | For | Due | Cost line | Amount | Paid | Still owed |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Esti (brand identity) | ESTI-1 | Sep 2026 | 2026-09-26 | Brand and design | 12 000 | - | **12 000** |
-| PJ (logo and brand guidelines) | PJ-1 | Oct 2026 | 2026-10-05 | Brand and design | 20 000 | - | **20 000** |
-| PPRA (via Mbali) | PPRA-1 | Oct 2026 | 2026-10-28 | Registrations and licences (PPRA | 14 793 | - | **14 793** |
+| Esti le Roux (brand identity) | 1438 | Sep 2026 | 2026-09-26 | Brand and design | 12 000 | - | **12 000** |
+| PJ (logo and brand guidelines) | 051026_01 | Oct 2026 | 2026-10-05 | Brand and design | 20 000 | - | **20 000** |
+| PPRA (via Mbali) | 281026 | Oct 2026 | 2026-10-28 | Registrations and licences (PPRA | 14 793 | - | **14 793** |
 
 ## Needs your eye
 - Costs paid by Johannes le Roux for Sold Direct from June to October 2026 (R25 973.75), from the receipts in the "Spent to date" sheet of context/funding/Sold-Direct-Funding-to-Launch.xlsx in the SoldDirect repository: Claude at 36% of each bill (Sold Direct's share), Vercel, Railway, Resend, Firecrawl, Twilio, Google Workspace and the two domains at 100%, and internet and phone at an estimated R1 500 a month. R16 876.69 of it was billed to Get Lucky Golf Club's account, R599.86 to Johannes's personal account, R997.20 to the Sold Direct Google account and R7 500 is the internet estimate. All of it is credited to Johannes's loan account until reimbursed from the first Paysoft tranche (term sheet, operating capital O1).

@@ -67,7 +67,7 @@ def test_costs_johannes_paid_before_the_bank_account_are_his_loan(lg):
 def test_supplier_bills_are_costs_of_their_month_and_owed_until_paid(lg):
     from sdbooks.reports import bill_rows
     bills = {b["number"]: b for b in lg.bills}
-    assert {"ESTI-1", "PJ-1", "PPRA-1"} <= set(bills)
+    assert {"1438", "051026_01", "281026"} <= set(bills)
     for b in bills.values():
         posted = [p for p in lg.postings if p.ref == f"bill:{b['number']}" and p.account == b["account"]]
         assert len(posted) == 1 and posted[0].date == b["cost_date"] and posted[0].amount == b["amount"]
