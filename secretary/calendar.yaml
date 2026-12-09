@@ -44,6 +44,7 @@ obligations:
     owner: Dean
     due: 2026-12-11
     action: Sign the definitive agreements and the amended MOI; receive tranche 1 (R272 406). File them in Drive (05 Paysoft investment). The MOU lapses on 18/12/2026 if not signed.
+    notes: "The MOU itself is signed by all four parties (Dean, also for the company; Johannes; Rika Kruger and Dave Moller for Paysoft), each dated 02/12/2026: https://drive.google.com/file/d/1u3Lv8doI_0_Uh0xjx1Dn0Khcdp7VzB82/view. The board's approval of it is in BR-2026-01, still to be signed. Only the definitive agreements remain (Johannes, 09/12/2026)."
   - id: moi-amendment
     title: File any MOI amendment with CIPC (CoR15.2)
     area: Companies Act
