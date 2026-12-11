@@ -73,8 +73,8 @@ def test_supplier_bills_are_costs_of_their_month_and_owed_until_paid(lg):
         assert len(posted) == 1 and posted[0].date == b["cost_date"] and posted[0].amount == b["amount"]
     owed = sum((x["owed"] for x in bill_rows(lg)), Decimal(0))
     assert owed == -lg.balance("800", lg.period_end)
-    pj = next(x for x in bill_rows(lg) if x["number"] == "051026_01")   # R12 000 paid by Johannes (journal)
-    assert (pj["paid"], pj["owed"]) == (Decimal("12000"), Decimal("8000"))
+    pj = next(x for x in bill_rows(lg) if x["number"] == "051026_01")   # R12 000 after discount, paid by Johannes
+    assert (pj["paid"], pj["owed"]) == (Decimal("12000"), Decimal("0"))
 
 
 def test_cap_table_ties_to_the_books_and_the_register(lg):

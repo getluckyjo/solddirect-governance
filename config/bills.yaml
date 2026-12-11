@@ -16,10 +16,10 @@ bills:
     number: "051026_01"
     date: 2026-10-05
     due: 2026-10-05
-    amount: 20000.00
+    amount: 12000.00
     account: "401"
     match: '\bpj\b'
-    description: Logo design and brand guidelines
+    description: Logo design and brand guidelines (R20 000 less an R8 000 discount)
   - supplier: PPRA (via Mbali)
     number: "281026"
     date: 2026-10-28

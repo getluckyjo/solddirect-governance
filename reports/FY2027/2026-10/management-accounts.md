@@ -6,11 +6,11 @@
 |---|---:|
 | Revenue, year to date | - |
 | Gross profit, year to date | - |
-| Net result, year to date | (72 767) |
+| Net result, year to date | (64 767) |
 | Cash at month end (all accounts) | - |
-| Average monthly costs, last 3 months (excl. depreciation) | 24 256 |
+| Average monthly costs, last 3 months (excl. depreciation) | 21 589 |
 | Average monthly revenue, last 3 months | - |
-| Equity (net assets) | (72 767) |
+| Equity (net assets) | (64 767) |
 | Loans from shareholders | 37 974 |
 
 ## Income statement by month
@@ -23,14 +23,14 @@
 | **Gross profit** | - | - | - | - |
 | **Operating expenses** |  |  |  |  |
 | Software | 3 715 | 2 801 | 5 239 | 11 755 |
-| Brand and design | - | 12 000 | 20 000 | 32 000 |
+| Brand and design | - | 12 000 | 12 000 | 24 000 |
 | Registrations and licences | - | - | 14 793 | 14 793 |
 | Telephone | 1 500 | 1 500 | 1 500 | 4 500 |
 | Start-up costs (before incorporation) | 9 719 | - | - | 9 719 |
-| **Total operating expenses** | 14 934 | 16 301 | 41 532 | 72 767 |
-| **Operating result** | (14 934) | (16 301) | (41 532) | (72 767) |
-| **Result before tax** | (14 934) | (16 301) | (41 532) | (72 767) |
-| **Net result for the period** | (14 934) | (16 301) | (41 532) | (72 767) |
+| **Total operating expenses** | 14 934 | 16 301 | 33 532 | 64 767 |
+| **Operating result** | (14 934) | (16 301) | (33 532) | (64 767) |
+| **Result before tax** | (14 934) | (16 301) | (33 532) | (64 767) |
+| **Net result for the period** | (14 934) | (16 301) | (33 532) | (64 767) |
 
 Costs are shown as positive numbers; a loss is in brackets.
 
@@ -53,13 +53,13 @@ Costs are shown as positive numbers; a loss is in brackets.
 | **Total assets** | - | - | - |
 | **Equity** |  |  |  |
 | Share capital | - | - | - |
-| Accumulated loss | (72 767) | (31 235) | - |
-| **Total equity** | (72 767) | (31 235) | - |
+| Accumulated loss | (64 767) | (31 235) | - |
+| **Total equity** | (64 767) | (31 235) | - |
 | **Liabilities** |  |  |  |
 | Loans from founders | 37 974 | 19 235 | - |
-| Trade payables | 34 793 | 12 000 | - |
+| Trade payables | 26 793 | 12 000 | - |
 | Suspense (transactions awaiting classification) | - | - | - |
-| **Total liabilities** | 72 767 | 31 235 | - |
+| **Total liabilities** | 64 767 | 31 235 | - |
 | **Total equity and liabilities** | - | - | - |
 
 ## Cash flow by month
@@ -99,11 +99,11 @@ Each bill is a cost of the month it belongs to and is owed (trade payables) unti
 | Supplier | Bill | For | Due | Cost line | Amount | Paid | Still owed |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Esti le Roux (brand identity) | 1438 | Sep 2026 | 2026-09-26 | Brand and design | 12 000 | - | **12 000** |
-| PJ (logo and brand guidelines) | 051026_01 | Oct 2026 | 2026-10-05 | Brand and design | 20 000 | 12 000 | **8 000** |
+| PJ (logo and brand guidelines) | 051026_01 | Oct 2026 | 2026-10-05 | Brand and design | 12 000 | 12 000 | - |
 | PPRA (via Mbali) | 281026 | Oct 2026 | 2026-10-28 | Registrations and licences (PPRA | 14 793 | - | **14 793** |
 
 ## Needs your eye
-- Provisional journal fy2027.yaml#5 (2026-10-05): PJ invoice 051026_01 (logo and brand guidelines, R20 000): R12 000 of it paid by Johannes le Roux from his own account in two payments (R5 000 and R7 000), owed to him until reimbursed. The rest of the invoice stays owed to PJ. Dated at the invoice date until the payment dates and proofs of payment are filed.
+- Provisional journal fy2027.yaml#5 (2026-10-05): PJ invoice 051026_01 (logo and brand guidelines, R20 000 less an R8 000 discount): the R12 000 paid in full by Johannes le Roux from his own account in two payments (R5 000 and R7 000), owed to him until reimbursed. Dated at the invoice date until the payment dates and proofs of payment are filed.
 - Costs paid by Johannes le Roux for Sold Direct from June to October 2026 (R25 973.75), from the receipts in the "Spent to date" sheet of context/funding/Sold-Direct-Funding-to-Launch.xlsx in the SoldDirect repository: Claude at 36% of each bill (Sold Direct's share), Vercel, Railway, Resend, Firecrawl, Twilio, Google Workspace and the two domains at 100%, and internet and phone at an estimated R1 500 a month. R16 876.69 of it was billed to Get Lucky Golf Club's account, R599.86 to Johannes's personal account, R997.20 to the Sold Direct Google account and R7 500 is the internet estimate. All of it is credited to Johannes's loan account until reimbursed from the first Paysoft tranche (term sheet, operating capital O1).
 
 _Generated 11 December 2026 from 0 bank statements and 0 bank lines._

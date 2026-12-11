@@ -32,10 +32,9 @@ entries:
     lines: {"485": 5238.69, "489": 1500.00, "651": -6738.69}
   - date: 2026-10-05
     memo: >-
-      PJ invoice 051026_01 (logo and brand guidelines, R20 000): R12 000 of it paid by Johannes le Roux
-      from his own account in two payments (R5 000 and R7 000), owed to him until reimbursed. The rest
-      of the invoice stays owed to PJ. Dated at the invoice date until the payment dates and proofs of
-      payment are filed.
+      PJ invoice 051026_01 (logo and brand guidelines, R20 000 less an R8 000 discount): the R12 000 paid
+      in full by Johannes le Roux from his own account in two payments (R5 000 and R7 000), owed to him
+      until reimbursed. Dated at the invoice date until the payment dates and proofs of payment are filed.
     lines: {"800": 12000.00, "651": -12000.00}
     pays_bill: "051026_01"
     provisional: true
