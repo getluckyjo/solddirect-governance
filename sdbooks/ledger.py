@@ -371,6 +371,14 @@ def build() -> Ledger:
                 continue
             lines = {str(k): D(v) for k, v in e["lines"].items()}
             lg.post(d, lines, e["memo"], f"{jf.stem}#{i}", "journal")
+            if e.get("pays_bill"):  # a supplier bill paid outside the bank (e.g. by a founder)
+                num, amt = str(e["pays_bill"]), lines.get("800", Decimal(0))
+                b = next((x for x in lg.bills if x["number"] == num), None)
+                if b is None or not Decimal(0) < amt <= b["outstanding"]:
+                    raise ValueError(f"{jf.name}#{i}: pays_bill {num} needs a bill in config/bills.yaml "
+                                     f"and an 800 debit of no more than what it still owes")
+                b["outstanding"] -= amt
+                b["payments"].append((d, amt))
             if e.get("provisional"):
                 lg.warnings.append(f"Provisional journal {jf.name}#{i} ({d}): {e['memo']}")
 

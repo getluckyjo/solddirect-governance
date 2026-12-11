@@ -1,6 +1,7 @@
 # Manual journals for the year ending 28 February 2027.
 # Each entry: date, memo, lines {account: amount} (debit +, credit -), must sum to zero.
 #   provisional: true                 -> listed as a warning on every report
+#   pays_bill: <number>               -> the 800 debit pays that bill in config/bills.yaml
 #   skip_if_statements_cover:         -> dropped automatically once real statements exist
 #     {folder: <statements folder>, through: <date>}
 notes:
@@ -29,3 +30,12 @@ entries:
   - date: 2026-10-31
     memo: October 2026 software and hosting (R5 238.69) and internet and phone (R1 500, estimate), paid by Johannes le Roux
     lines: {"485": 5238.69, "489": 1500.00, "651": -6738.69}
+  - date: 2026-10-05
+    memo: >-
+      PJ invoice 051026_01 (logo and brand guidelines, R20 000): R12 000 of it paid by Johannes le Roux
+      from his own account in two payments (R5 000 and R7 000), owed to him until reimbursed. The rest
+      of the invoice stays owed to PJ. Dated at the invoice date until the payment dates and proofs of
+      payment are filed.
+    lines: {"800": 12000.00, "651": -12000.00}
+    pays_bill: "051026_01"
+    provisional: true
