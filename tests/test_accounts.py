@@ -59,8 +59,13 @@ def test_balance_sheet_balances(lg):
 
 
 def test_costs_johannes_paid_before_the_bank_account_are_his_loan(lg):
-    """The receipts in journals/fy2027.yaml: R25 973.75 from June to October 2026, plus R12 000 of PJ's bill."""
-    assert -lg.balance("651", date(2026, 10, 31)) == Decimal("25973.75") + Decimal("12000")
+    """The receipts in journals/fy2027.yaml: R25 973.75 from June to October 2026, plus R5 000 of PJ's bill.
+    Dean paid the other R5 000 of PJ's bill."""
+    assert -lg.balance("651", date(2026, 10, 31)) == Decimal("25973.75") + Decimal("5000")
+    assert -lg.balance("652", date(2026, 10, 31)) == Decimal("5000")
+    # November (R5 373.41); December to the 16th (R3 970.11) posts when December is reported
+    if lg.period_end >= date(2026, 11, 30):
+        assert -lg.balance("651", date(2026, 11, 30)) == Decimal("36347.16")
     assert lg.balance("430", date(2026, 10, 31), lg.opening_date) == Decimal("9719.16")   # June and July: start-up
 
 
@@ -73,8 +78,8 @@ def test_supplier_bills_are_costs_of_their_month_and_owed_until_paid(lg):
         assert len(posted) == 1 and posted[0].date == b["cost_date"] and posted[0].amount == b["amount"]
     owed = sum((x["owed"] for x in bill_rows(lg)), Decimal(0))
     assert owed == -lg.balance("800", lg.period_end)
-    pj = next(x for x in bill_rows(lg) if x["number"] == "051026_01")   # R12 000 after discount, paid by Johannes
-    assert (pj["paid"], pj["owed"]) == (Decimal("12000"), Decimal("0"))
+    pj = next(x for x in bill_rows(lg) if x["number"] == "051026_01")   # R10 000 after discount, paid by the founders
+    assert (pj["paid"], pj["owed"]) == (Decimal("10000"), Decimal("0"))
 
 
 def test_cap_table_ties_to_the_books_and_the_register(lg):

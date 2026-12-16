@@ -14,6 +14,15 @@ notes:
     Johannes's personal account, R997.20 to the Sold Direct Google account and R7 500 is the internet
     estimate. All of it is credited to Johannes's loan account until reimbursed from the first Paysoft
     tranche (term sheet, operating capital O1).
+  - >-
+    November and December 2026 (to 16 December) use the same basis, from the receipts in the Get Lucky,
+    personal and Sold Direct mailboxes: Claude Ultra at 36%; Railway, Vercel Pro and its database usage,
+    Resend and Firecrawl (the Get Lucky-billed account) at 100%; internet and phone at R1 500 a month
+    (estimate). Dollar receipts use R17.08 to the dollar, the average of November's two rand-charged
+    receipts (Resend 17.1128, Firecrawl 17.0563); December had none, so it uses the same rate. Left out:
+    the Vercel domain badbadlove.com, the GoDaddy domains (none are Sold Direct's), Supabase (the
+    sold-direct project only started on 10 December), a Firecrawl plan on Johannes's personal account,
+    and the November Google Workspace invoice 5753344064 and December Resend charge, both still unpaid.
 entries:
   - date: 2026-08-03
     memo: >-
@@ -32,9 +41,22 @@ entries:
     lines: {"485": 5238.69, "489": 1500.00, "651": -6738.69}
   - date: 2026-10-05
     memo: >-
-      PJ invoice 051026_01 (logo and brand guidelines, R20 000 less an R8 000 discount): the R12 000 paid
-      in full by Johannes le Roux from his own account in two payments (R5 000 and R7 000), owed to him
+      PJ invoice 051026_01 (logo and brand guidelines, R10 000 after PJ's discount): paid in full by the
+      founders from their own accounts, R5 000 by Johannes le Roux and R5 000 by Dean Kruger, owed to each
       until reimbursed. Dated at the invoice date until the payment dates and proofs of payment are filed.
-    lines: {"800": 12000.00, "651": -12000.00}
+    lines: {"800": 10000.00, "651": -5000.00, "652": -5000.00}
     pays_bill: "051026_01"
     provisional: true
+  - date: 2026-11-30
+    memo: >-
+      November 2026 software and hosting (R3 873.41) and internet and phone (R1 500, estimate), paid by
+      Johannes le Roux. Receipts: Railway 2335-1986 and 2118-3633 (upgrade to Pro); Resend 2148-1928;
+      Firecrawl 2049-1396, 2745-8730, 2001-3314 and 2697-1371; Vercel 2869-8392-4162 (database usage) and
+      2200-1878-4636 (Pro); Claude Ultra 2187-5256-5095 at 36%.
+    lines: {"485": 3873.41, "489": 1500.00, "651": -5373.41}
+  - date: 2026-12-16
+    memo: >-
+      December 2026 to the 16th: software and hosting (R2 470.11) and internet and phone (R1 500,
+      estimate), paid by Johannes le Roux. Receipts: Railway 2911-5202; Vercel 2046-8819-0413 (database
+      usage) and 2919-2844-3029 (Pro); Claude Ultra 2580-5105-5203 at 36%.
+    lines: {"485": 2470.11, "489": 1500.00, "651": -3970.11}

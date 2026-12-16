@@ -4,7 +4,7 @@ registration: 2026/615735/07
 currency: ZAR
 financial_year_end_month: 2        # year ends 28/29 February; the first year ends 28 February 2027
 books_open: 2026-08-02             # the day before incorporation (3 August 2026); everything is posted from 3 August
-report_to: 2026-10-31              # until the first bank statements arrive: the last month the journals cover
+report_to: 2026-11-30              # until the first bank statements arrive: the last month the journals cover
 
 # Bank accounts. `suffix` is matched against the account number printed on each statement, so
 # statements route themselves to the right folder and ledger account. The first account is the
