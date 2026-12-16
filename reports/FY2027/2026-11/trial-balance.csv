@@ -4,5 +4,6 @@ account,name,type,debit,credit
 430,Start-up costs (before incorporation),expense,9719.16,
 485,Software,expense,15628.00,
 489,Telephone,expense,6000.00,
-651,Loan - Johannes le Roux,liability,,43347.16
+651,Loan - Johannes le Roux,liability,,38347.16
+652,Loan - Dean Kruger,liability,,5000.00
 800,Trade payables,liability,,26793.00
