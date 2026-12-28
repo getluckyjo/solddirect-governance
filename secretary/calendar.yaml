@@ -34,17 +34,18 @@ obligations:
     area: Companies Act
     law: "Companies Act s117-s118 (Takeover Regulations); CIPC beneficial ownership guidance for affected companies"
     owner: Dean (attorney to confirm)
-    due: 2026-12-11
+    due: 2027-01-29
     action: Ask the attorney to confirm, before signing, that issuing 15% to Paysoft is an issue, not a transfer of more than 10% within 24 months, so Sold Direct stays a non-affected company and files beneficial ownership through the securities register.
+    notes: "Moves with the Paysoft agreements, which are signed in the new year (Johannes, 28/12/2026)."
     source: https://www.cipc.co.za/wp-content/uploads/2025/08/Beneficial-Ownership-AFFECTED-COMPANIES.pdf
   - id: paysoft-agreements
     title: Sign the Paysoft subscription and shareholders' agreements
     area: Agreements
     law: "MOU 02/12/2026 clauses 14-16; term sheet"
     owner: Dean
-    due: 2026-12-11
-    action: Sign the definitive agreements and the amended MOI; receive tranche 1 (R272 406). File them in Drive (05 Paysoft investment). The MOU lapses on 18/12/2026 if not signed.
-    notes: "The MOU itself is signed by all four parties (Dean, also for the company; Johannes; Rika Kruger and Dave Moller for Paysoft), each dated 02/12/2026: https://drive.google.com/file/d/1u3Lv8doI_0_Uh0xjx1Dn0Khcdp7VzB82/view. The board's approval of it is in BR-2026-01, still to be signed. Only the definitive agreements remain (Johannes, 09/12/2026)."
+    due: 2027-01-29
+    action: Sign the definitive agreements and the amended MOI; receive the rest of tranche 1 (R272 406 in all). File them in Drive (05 Paysoft investment).
+    notes: "The MOU itself is signed by all four parties (Dean, also for the company; Johannes; Rika Kruger and Dave Moller for Paysoft), each dated 02/12/2026: https://drive.google.com/file/d/1u3Lv8doI_0_Uh0xjx1Dn0Khcdp7VzB82/view. The board's approval of it is in BR-2026-01, which Dean returned signed on 23/12/2026 (to file in Drive). Only the definitive agreements remain (Johannes, 09/12/2026). Paysoft funded the urgent payments on 17/12/2026 (Mbali's and Esti's invoices and the founders' costs, as listed in Johannes's email to Rika of 16/12/2026); the agreements are done in the new year (Johannes, 28/12/2026). The due date of 29/01/2027 is a placeholder at the end of January, before Mbali's principal fee is paid from the February tranche on 15/02/2027; change it when Rika gives a date."
   - id: moi-amendment
     title: File any MOI amendment with CIPC (CoR15.2)
     area: Companies Act
@@ -227,13 +228,13 @@ obligations:
     source: https://www.sars.gov.za/types-of-tax/pay-as-you-earn/registering/
   # ------------------------------------------------------------ PPRA (estate agency)
   - id: ppra-invoice-and-lodging
-    title: Pay Mbali's registration invoice so the PPRA applications are lodged
+    title: Send Mbali the documents so the PPRA applications are lodged
     area: Property Practitioners Act
     law: "Property Practitioners Act s47 and s49 (the PPRA decides an FFC application within 30 working days); FFC Queries Liaison invoice 281026 of 28/10/2026 (full payment before the service is completed)"
     owner: Dean
     due: 2026-12-18
-    action: "Pay Mbali's registration invoice (R14 793: agency registration R3 625, trust account exemption R2 635, linking the principal and issuing certificates R1 760, PPRA fees R6 773) from Paysoft's first tranche, after confirming her banking details with her by phone. Her second invoice (R30 000, principal fee February to July 2027) is paid on 15/02/2027. With the payment send her the documents on her list of 09/12/2026: the business application form, the individual application forms, the resolution letter setting out each person's position, certified copies of the directors' IDs, the FIC (goAML) registration and the SARS tax compliance PIN letter. Get her written confirmation that the firm's and Dean's applications are lodged; file the proof of payment and her confirmation in Drive (07 PPRA and FICA)."
-    notes: "Nothing has been paid to Mbali yet, so the applications are not lodged. The bill is in config/bills.yaml (invoice 281026, a trade payable since 28/10/2026). Lodged by 18/12/2026, a decision within 30 working days falls about 02/02/2027, in time for Dean's candidate FFC (needed by about 12/02/2027 for the August PDE 4) and the March soft launch; lodged in mid-January, it falls about 26/02/2027. Mbali emailed on 07/12/2026 (cc Gert and Dean) for a split invoice and an update by 09/12/2026. Mbali replied on 09/12/2026 with the two invoices: she lodges once the R14 793 is paid, does the trust account exemption affidavit herself as interim principal, and needs no auditor's letter as we hold no trust account. Our reply (drafted 10/12/2026) asks how goAML handles the FFC number for a new firm."
+    action: "Mbali's registration invoice (R14 793: agency registration R3 625, trust account exemption R2 635, linking the principal and issuing certificates R1 760, PPRA fees R6 773) is paid. Send her the documents on her list of 09/12/2026: the business application form, the individual application forms, the resolution letter setting out each person's position, certified copies of the directors' IDs, the FIC (goAML) registration and the SARS tax compliance PIN letter. Her second invoice (R30 000, principal fee February to July 2027) is paid on 15/02/2027. Get her written confirmation that the firm's and Dean's applications are lodged; file the proof of payment and her confirmation in Drive (07 PPRA and FICA)."
+    notes: "Paysoft paid Mbali's invoice 281026 on 17/12/2026 with the other urgent payments (Rika, 17/12/2026; Johannes, 28/12/2026); the bill in config/bills.yaml clears when the December statement is posted. The applications are lodged once she has the documents. Before payment: the bill is in config/bills.yaml (invoice 281026, a trade payable since 28/10/2026). Lodged by 18/12/2026, a decision within 30 working days falls about 02/02/2027, in time for Dean's candidate FFC (needed by about 12/02/2027 for the August PDE 4) and the March soft launch; lodged in mid-January, it falls about 26/02/2027. Mbali emailed on 07/12/2026 (cc Gert and Dean) for a split invoice and an update by 09/12/2026. Mbali replied on 09/12/2026 with the two invoices: she lodges once the R14 793 is paid, does the trust account exemption affidavit herself as interim principal, and needs no auditor's letter as we hold no trust account. Our reply (drafted 10/12/2026) asks how goAML handles the FFC number for a new firm."
     source: https://theppra.org.za/faqs/faq-licensing/
   - id: ffc-company-and-dean
     title: Fidelity Fund certificates for the company and Dean
