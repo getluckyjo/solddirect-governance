@@ -178,8 +178,9 @@ obligations:
     area: Tax
     law: "Tax Administration Act s22, s246 (public officer) and s256 (tax compliance status); Income Tax Act s67; Property Practitioners Act s50(a)(vii) (no FFC without tax clearance)"
     owner: Dean
-    due: 2026-12-18
+    due: 2027-01-29
     action: Confirm the income tax reference, register the company on eFiling, register Dean as public officer and registered representative, and get the tax compliance status PIN the PPRA needs for the FFC. Record references in Drive (06 SARS) only.
+    notes: "Mbali and the founders agreed to do all the registrations in January 2027 (Johannes, 28/12/2026)."
   - id: provisional-tax
     title: Provisional tax return (IRP6)
     area: Tax
@@ -232,9 +233,9 @@ obligations:
     area: Property Practitioners Act
     law: "Property Practitioners Act s47 and s49 (the PPRA decides an FFC application within 30 working days); FFC Queries Liaison invoice 281026 of 28/10/2026 (full payment before the service is completed)"
     owner: Dean
-    due: 2026-12-18
+    due: 2027-01-29
     action: "Mbali's registration invoice (R14 793: agency registration R3 625, trust account exemption R2 635, linking the principal and issuing certificates R1 760, PPRA fees R6 773) is paid. Send her the documents on her list of 09/12/2026: the business application form, the individual application forms, the resolution letter setting out each person's position, certified copies of the directors' IDs, the FIC (goAML) registration and the SARS tax compliance PIN letter. Her second invoice (R30 000, principal fee February to July 2027) is paid on 15/02/2027. Get her written confirmation that the firm's and Dean's applications are lodged; file the proof of payment and her confirmation in Drive (07 PPRA and FICA)."
-    notes: "Paysoft paid Mbali's invoice 281026 on 17/12/2026 with the other urgent payments (Rika, 17/12/2026; Johannes, 28/12/2026); the bill in config/bills.yaml clears when the December statement is posted. The applications are lodged once she has the documents. Before payment: the bill is in config/bills.yaml (invoice 281026, a trade payable since 28/10/2026). Lodged by 18/12/2026, a decision within 30 working days falls about 02/02/2027, in time for Dean's candidate FFC (needed by about 12/02/2027 for the August PDE 4) and the March soft launch; lodged in mid-January, it falls about 26/02/2027. Mbali emailed on 07/12/2026 (cc Gert and Dean) for a split invoice and an update by 09/12/2026. Mbali replied on 09/12/2026 with the two invoices: she lodges once the R14 793 is paid, does the trust account exemption affidavit herself as interim principal, and needs no auditor's letter as we hold no trust account. Our reply (drafted 10/12/2026) asks how goAML handles the FFC number for a new firm."
+    notes: "Mbali and the founders agreed to do all the registrations in January 2027 (Johannes, 28/12/2026). Lodged by 15/01/2027, the PPRA decides within 30 working days, by about 26/02/2027; lodged by 29/01/2027, by about 12/03/2027, still before the 01/04/2027 launch. Either way Dean's candidate FFC issues after about 12/02/2027, so his PDE 4 moves from August to November 2027 (see dean-pde4). Paysoft paid Mbali's invoice 281026 on 17/12/2026 with the other urgent payments (Rika, 17/12/2026; Johannes, 28/12/2026); the bill in config/bills.yaml clears when the December statement is posted. The applications are lodged once she has the documents. Before payment: the bill is in config/bills.yaml (invoice 281026, a trade payable since 28/10/2026). Lodged by 18/12/2026, a decision within 30 working days falls about 02/02/2027, in time for Dean's candidate FFC (needed by about 12/02/2027 for the August PDE 4) and the March soft launch; lodged in mid-January, it falls about 26/02/2027. Mbali emailed on 07/12/2026 (cc Gert and Dean) for a split invoice and an update by 09/12/2026. Mbali replied on 09/12/2026 with the two invoices: she lodges once the R14 793 is paid, does the trust account exemption affidavit herself as interim principal, and needs no auditor's letter as we hold no trust account. Our reply (drafted 10/12/2026) asks how goAML handles the FFC number for a new firm."
     source: https://theppra.org.za/faqs/faq-licensing/
   - id: ffc-company-and-dean
     title: Fidelity Fund certificates for the company and Dean
@@ -250,9 +251,9 @@ obligations:
     area: Companies Act
     law: "Property Practitioners Act s48(2) (every director needs an FFC); PPRA licensing FAQ (company resolution and CIPC documents showing the principal's directorship); Companies Act s70(6) and Regulation 30(7A)(e) (CoR39 within 10 business days); MOU clause 7 (related-party deal)"
     owner: Dean (Secretary prepares)
-    due: 2026-12-18
+    due: 2027-01-29
     action: "Get Paysoft's written approval first (asked 10/12/2026), as we pay Mbali as principal. Then sign the resolution appointing Mbali Chonco as a director, recording that she holds no shares and is on the company record only for the PPRA registration as our principal; get her consent to act and a certified copy of her ID; file the CoR39 within 10 business days; update secretary/registers/directors.yaml (names only) and log the resolution. Send the CIPC confirmation to Mbali with the PPRA documents and file both in Drive (04 Directors and beneficial ownership)."
-    notes: "Mbali (09/12/2026): she must appear on the company's CIPC record for the PPRA registration; CIPC has no 'no shares' category, so the resolution should say she holds no shares and appears only for PPRA compliance. She holds an FFC as a principal. She has no professional indemnity cover of her own; the broker has been asked whether our policy can cover her (see insurance-quotes). When Dean qualifies as principal, decide with her whether she stays on as a director (CoR39 again)."
+    notes: "Mbali and the founders agreed to do all the registrations in January 2027 (Johannes, 28/12/2026). Mbali (09/12/2026): she must appear on the company's CIPC record for the PPRA registration; CIPC has no 'no shares' category, so the resolution should say she holds no shares and appears only for PPRA compliance. She holds an FFC as a principal. She has no professional indemnity cover of her own; the broker has been asked whether our policy can cover her (see insurance-quotes). When Dean qualifies as principal, decide with her whether she stays on as a director (CoR39 again)."
     source: https://theppra.org.za/faqs/faq-licensing/
   # Dean's route to principal (UCT architecture degree; principal about Q1-Q2 2028)
   - id: dean-equivalency-exemption
@@ -269,9 +270,9 @@ obligations:
     area: Property Practitioners Act
     law: "Property Practitioners Act s48(1)-(2) (no acting without an FFC; every director needs one) and s47; Property Practitioners Regulations 33.4 (candidate property practitioners: supervision, practical modules, at most 180 days as a candidate before the PDE without the PPRA's consent)"
     owner: Dean
-    due: 2026-12-18
-    action: "Complete and sign Dean's individual application as a candidate property practitioner, with Mbali as his supervising principal, and give it to Mbali with the firm's documents so both are lodged together by 18/12/2026. Confirm with Mbali that she supervises Dean and signs off his six practical modules (asked 11/12/2026). File the lodged application and Mbali's confirmation in Drive (07 PPRA and FICA)."
-    notes: "Decided 11/12/2026 (Johannes and Dean): Dean is our candidate practitioner, so he can work on mandates and sales from launch under Mbali's supervision while he qualifies, and the regulation 41.17 director exemption (R2 200, for directors not concerned with practitioners' work) is not applied for. Acting without an FFC is an offence (s48), so his candidate FFC must issue before launch; it should issue by about 12/02/2027 for the August 2027 PDE 4. Then the equivalency exemption, PDE 4, non-principal status, PDE 5 and principal (items below)."
+    due: 2027-01-29
+    action: "Complete and sign Dean's individual application as a candidate property practitioner, with Mbali as his supervising principal, and give it to Mbali with the firm's documents so both are lodged together in January 2027. Confirm with Mbali that she supervises Dean and signs off his six practical modules (asked 11/12/2026). File the lodged application and Mbali's confirmation in Drive (07 PPRA and FICA)."
+    notes: "Mbali and the founders agreed to do all the registrations in January 2027 (Johannes, 28/12/2026). Decided 11/12/2026 (Johannes and Dean): Dean is our candidate practitioner, so he can work on mandates and sales from launch under Mbali's supervision while he qualifies, and the regulation 41.17 director exemption (R2 200, for directors not concerned with practitioners' work) is not applied for. Acting without an FFC is an offence (s48), so his candidate FFC must issue before launch; it should issue by about 12/02/2027 for the August 2027 PDE 4. Then the equivalency exemption, PDE 4, non-principal status, PDE 5 and principal (items below)."
     source: https://theppra.org.za/faqs/faq-licensing/
   - id: dean-pde4
     title: Dean writes the PDE 4
@@ -305,9 +306,9 @@ obligations:
     area: Property Practitioners Act
     law: "Property Practitioners Act s54(1) and (5); Regulations 2.1 and 2.4 (exemption by affidavit; 60 days' notice before receiving any trust money)"
     owner: Dean
-    due: 2026-12-18
+    due: 2027-01-29
     action: "Mbali (interim principal) files the trust account exemption affidavit with the firm's registration, with the undertaking to give 60 days' notice before ever receiving trust money. Get a copy of the filed affidavit for Drive (07 PPRA and FICA)."
-    notes: "Decided: buyers' deposits always go to the conveyancer's trust account, so Sold Direct holds no trust money (our email to Mbali, 07/12/2026). Mbali (09/12/2026) does the affidavit herself; no auditor's letter is needed. With the exemption the PPRA still requires independently reviewed AFS each year (see the PPRA audit submission). Opening a trust account later needs the 60 days' notice, an auditor and the PPRA's details first."
+    notes: "Mbali and the founders agreed to do all the registrations in January 2027 (Johannes, 28/12/2026). Decided: buyers' deposits always go to the conveyancer's trust account, so Sold Direct holds no trust money (our email to Mbali, 07/12/2026). Mbali (09/12/2026) does the affidavit herself; no auditor's letter is needed. With the exemption the PPRA still requires independently reviewed AFS each year (see the PPRA audit submission). Opening a trust account later needs the 60 days' notice, an auditor and the PPRA's details first."
     source: https://www.gov.za/sites/default/files/gcis_document/202201/45735pr47.pdf
   - id: ppra-audit-submission
     title: Submit the reviewed AFS (and any trust account audit) to the PPRA
@@ -360,10 +361,10 @@ obligations:
     area: B-BBEE
     law: "Amended Property Sector Code para 8.2 and 8.6 (estate agency EME below R2.5 million turnover; sworn affidavit each year); Property Practitioners Act s50(a)(x)"
     owner: Dean
-    due: 2026-12-18
+    due: 2027-01-29
     recur: {every: year}
     action: Confirm the affidavit filed with the FFC application uses the property sector template, note the date it was commissioned and file it in Drive. Renew it before 12 months from that date.
-    notes: Valid for 12 months from the commissioner's signature; set the next due date from that date once known.
+    notes: "Mbali and the founders agreed to do all the registrations in January 2027 (Johannes, 28/12/2026). Valid for 12 months from the commissioner's signature; set the next due date from that date once known."
     source: https://bbbeecommission.co.za/wp-content/uploads/2017/12/Amended-Property-Sector-Codes-of-Good-Practice_1-1.pdf
   # ------------------------------------------------------------ FICA (estate agents are accountable institutions)
   - id: fic-registration
@@ -371,9 +372,9 @@ obligations:
     area: FICA
     law: "Financial Intelligence Centre Act s43B; Schedule 1 item 3; FIC PCC 5D (estate agencies register per FFC, within 90 days of commencing business)"
     owner: Dean
-    due: 2026-12-18
-    action: Register on goAML now, before the PPRA applications are lodged, and send the confirmation to Mbali with her documents. If goAML asks for the firm's FFC number, use the route Mbali or the FIC contact centre gives for a new firm, and record it here. File the confirmation in Drive (07 PPRA and FICA).
-    notes: "Mbali (09/12/2026): FIC registration must be completed before the PPRA registers the company. If the 90-day clock runs from incorporation (03/08/2026), it ended on 01/11/2026, so register now either way."
+    due: 2027-01-29
+    action: Register on goAML in January 2027, before the PPRA applications are lodged, and send the confirmation to Mbali with her documents. If goAML asks for the firm's FFC number, use the route Mbali or the FIC contact centre gives for a new firm, and record it here. File the confirmation in Drive (07 PPRA and FICA).
+    notes: "Mbali and the founders agreed to do all the registrations in January 2027 (Johannes, 28/12/2026). Mbali (09/12/2026): FIC registration must be completed before the PPRA registers the company. If the 90-day clock runs from incorporation (03/08/2026), it ended on 01/11/2026, so register now either way."
     source: https://www.fic.gov.za/faq/
   - id: fica-rmcp
     title: Risk management and compliance programme, compliance officer and training
